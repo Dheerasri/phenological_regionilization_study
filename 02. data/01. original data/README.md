@@ -30,11 +30,11 @@ The original study uses three datasets:
 
 |---|---|---|
 
-| Synthetic landscape | Controlled dataset with predefined spatial and phenological structures | Pending |
+| Synthetic landscape | Controlled dataset with predefined spatial and phenological structures | Acquired |
 
-| Mount Kenya | Real-world study area with an expert reference classification | Pending |
+| Mount Kenya | Real-world study area with an expert reference classification | Acquired |
 
-| Argentine Chaco | Real-world study area with an expert reference classification | Pending |
+| Argentine Chaco | Real-world study area with an expert reference classification | Acquired |
 
 
 

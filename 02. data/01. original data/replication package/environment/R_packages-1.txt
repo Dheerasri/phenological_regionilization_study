@@ -1,0 +1,8 @@
+ggplot2==4.0.0
+landscapemetrics==2.2.1
+raster==3.5.29
+sabre==0.4.3
+sf==1.0.8
+speCluster==0.0.1
+supercells==1.0.0
+terra==1.6.17

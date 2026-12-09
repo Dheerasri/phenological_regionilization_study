@@ -287,3 +287,6 @@ The dedicated reproduction kernel is now operational, and the core dependencies 
 
 **Next step:** Begin the 900-unit synthetic ARiSeL experiment.
 
+
+The rest of this file has been moved into the issues heading under the GitHub repository of this study.
+

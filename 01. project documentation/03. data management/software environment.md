@@ -268,3 +268,23 @@ These files record the installed Python packages and their versions. They do not
 
 The computational environment used for the independent replication will be documented following integration of the replication materials.
 
+### Environment Update — 16 December 2026 17:31 pm
+
+During the reproduction of ARiSeL on the synthetic 8,100-unit dataset, additional packages were installed to reconstruct the missing temporal attributes from the supplied multiband GeoTIFF.
+
+| Package | Version |
+|---|---|
+| Rasterio | 1.3.2 |
+| Affine | 2.3.1 |
+| Snuggs | 1.4.7 |
+
+Rasterio was installed without automatically modifying the existing dependencies. Affine and Snuggs were subsequently installed to resolve missing dependencies. Following a kernel restart, Rasterio was successfully imported and used for raster-based attribute extraction.
+
+A subsequent dependency check reported the following unresolved compatibility conflict:
+
+`libpysal 4.8.1 has requirement shapely>=2, but you have shapely 1.8.5.post1.`
+
+We retained the existing package versions to avoid disrupting the working reproduction environment. Despite this reported conflict, all five ARiSeL configurations for the synthetic 8,100-unit dataset were successfully executed and validated.
+
+The `requirements_crib_reproduction.txt` file was regenerated to capture the updated Python environment.
+

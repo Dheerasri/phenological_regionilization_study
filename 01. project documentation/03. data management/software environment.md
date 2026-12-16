@@ -1,84 +1,270 @@
-\# Software Environment
+\### Environment A — ITC CRIB: Reconstructed Reproduction Environment
 
 
 
-\## 1. Computing Environment
+\*\*Computing environment\*\*
 
 
 
-\- Operating system:
+\- Operating system: Linux
 
-\- Computer specifications:
+\- Kernel: 5.10.192-tegra
 
-\- Primary working environment:
+\- Architecture: ARM64 (aarch64)
 
+\- GNU C Library: glibc 2.29
 
+\- Working environment: ITC CRIB
 
-\## 2. Programming Environment
-
-
-
-\- Programming language:
-
-\- Python version:
-
-\- Python distribution:
-
-\- Notebook environment:
+\- Hardware specifications: Not yet recorded
 
 
 
-\## 3. Software and Libraries
+\*\*Programming environment\*\*
 
 
 
-| Software / Library | Version | Purpose |
+\- Programming language: Python
 
-|---|---|---|
+\- Python version: 3.8.10
 
-| Python | To be recorded | Programming |
+\- Compiler: GCC 9.4.0
 
-| Jupyter Notebook | To be recorded | Analysis |
+\- Environment name: phenoregion\_reproduction
 
-| QGIS | To be recorded | GIS and spatial data processing |
+\- Python executable: `/home/jovyan/phenoregion\\\_reproduction/bin/python`
 
-| Google Earth Engine | To be recorded | Remote sensing data access and processing |
-
-| NumPy | To be recorded | Numerical computing |
-
-| pandas | To be recorded | Data manipulation |
-
-| GeoPandas | To be recorded | Vector geospatial processing |
-
-| rasterio | To be recorded | Raster data processing |
-
-| scikit-learn | To be recorded | Machine learning and clustering |
+\- Notebook kernel: IPython kernel (ipykernel 6.16.0)
 
 
 
-\## 4. Environment Management
+\*\*Software and dependencies\*\*
 
 
 
-Record how software and dependencies are installed, updated and maintained.
-
-
-
-\## 5. Reproducibility
-
-
-
-Record the environment configuration used for each major analysis. Where possible, preserve dependency versions in a requirements file or environment configuration.
-
-
-
-\## 6. Updates
-
-
-
-| Date | Change | Reason |
+| Library | Version | Purpose |
 
 |---|---|---|
 
-| | | |
+| NumPy | 1.23.5 | Numerical computing |
+
+| pandas | 1.4.4 | Data manipulation |
+
+| GeoPandas | 0.11.1 | Vector geospatial processing |
+
+| PyGeoDa | 0.0.8.post1 | Spatial weights and regionalisation |
+
+| SciPy | 1.10.1 | Scientific computing |
+
+| scikit-learn | 1.3.2 | Clustering and statistical evaluation |
+
+| Shapely | 1.8.5.post1 | Geometry processing |
+
+| Fiona | 1.9.6 | Geospatial file access |
+
+| pyproj | 3.5.0 | Coordinate reference systems |
+
+| ipykernel | 6.16.0 | Python notebook kernel |
+
+
+
+\*\*Environment management\*\*
+
+
+
+A dedicated Python environment was established to reconstruct the software dependencies specified in the original study.
+
+
+
+Rasterio, Jupyter Notebook and JupyterLab were not installed within this dedicated environment. Notebook execution was supported through the registered Python kernel.
+
+
+
+\*\*Reproducibility considerations\*\*
+
+
+
+The environment was used for regionalisation reproduction attempts and spatial connectivity diagnostics. Matching the listed Python package versions did not resolve all execution failures. Equivalence with the original study's complete operating system and native dependency configuration has not been established.
+
+
+
+\*\*Configuration verified:\*\* 16 December 2026.
+
+The installed Python dependencies were exported on 16 December 2026 using pip freeze and preserved in requirements\_crib\_reproduction.txt
+
+
+### Environment B — ITC CRIB: Global Python Environment
+
+**Computing environment**
+
+- Operating system: Linux
+- Kernel: 5.10.192-tegra
+- Architecture: ARM64 (aarch64)
+- GNU C Library: glibc 2.29
+- Working environment: ITC CRIB
+- Hardware specifications: Not yet recorded
+
+**Programming environment**
+
+- Programming language: Python
+- Python version: 3.8.10
+- Compiler: GCC 9.4.0
+- Environment: Global Python environment
+- Python executable: `/usr/bin/python`
+- Jupyter Notebook: 6.4.12
+- JupyterLab: 3.4.8
+- IPython kernel: 6.16.0
+
+**Software and dependencies**
+
+| Library | Version | Purpose |
+|---|---|---|
+| NumPy | 1.23.3 | Numerical computing |
+| pandas | 1.4.4 | Data manipulation |
+| GeoPandas | 0.11.1 | Vector geospatial processing |
+| PyGeoDa | 0.1.3 | Spatial weights and regionalisation |
+| SciPy | 1.8.1 | Scientific computing |
+| scikit-learn | 1.1.1 | Clustering and statistical evaluation |
+| Rasterio | 1.3.2 | Raster data processing |
+| Shapely | 1.8.4 | Geometry processing |
+| Fiona | 1.8.21 | Geospatial file access |
+| pyproj | 3.4.0 | Coordinate reference systems |
+| ipykernel | 6.16.0 | Python notebook kernel |
+
+**Environment management**
+
+The existing CRIB global Python environment was used as an alternative computational environment to investigate execution failures encountered in the reconstructed reproduction environment. PyGeoDa 0.1.3 was installed for these tests.
+
+**Reproducibility considerations**
+
+The global environment contained different versions of several geospatial and scientific computing libraries. REDCAP execution failures persisted in this environment, indicating that the problem was not exclusive to the reconstructed Python environment.
+
+The exact cause of the execution failures remained unresolved.
+
+**Configuration verified:** 16 December 2026.
+
+
+
+
+### Environment C — Local Windows Reproduction Environment
+
+**Computing environment**
+
+- Operating system: Windows (build 10.0.26300)
+- Architecture: AMD64 (x86-64)
+- Processor: Intel64 Family 6 Model 186 Stepping 3
+- Working environment: Local personal computer
+- Execution interface: Windows Command Prompt
+
+**Programming environment**
+
+- Programming language: Python
+- Python version: 3.8.10
+- Environment type: Python virtual environment
+- Environment name: phenoregion_reproduction
+- Python executable: `phenoregion_reproduction\Scripts\python.exe`
+
+**Software and dependencies**
+
+| Library | Version | Purpose |
+|---|---|---|
+| NumPy | 1.23.5 | Numerical computing |
+| pandas | 1.4.4 | Data manipulation |
+| GeoPandas | 0.11.1 | Vector geospatial processing |
+| PyGeoDa | 0.0.8.post1 | Spatial weights and regionalisation |
+| SciPy | 1.10.1 | Scientific computing |
+| scikit-learn | 1.3.2 | Clustering and statistical evaluation |
+| Shapely | 1.8.5.post1 | Geometry processing |
+| Fiona | 1.9.6 | Geospatial file access |
+| pyproj | 3.5.0 | Coordinate reference systems |
+
+**Environment management**
+
+A dedicated Python virtual environment was established on a local Windows computer to reconstruct the principal software dependencies specified in the original study.
+
+Execution and troubleshooting were conducted through the Windows Command Prompt rather than a Jupyter notebook.
+
+**Reproducibility considerations**
+
+The local Windows environment was used to investigate whether the ARiSeL execution failures were specific to the ITC CRIB computing environment.
+
+The principal regionalisation dependencies were consistent with those installed in the reconstructed CRIB environment. However, the two environments differed in operating system, processor architecture and potentially native library configurations.
+
+ARiSeL execution difficulties persisted across both computing environments.
+
+**Configuration verified:** 16 December 2026.
+
+
+
+### Environment D — Desktop Geospatial Software
+
+**Computing environment**
+
+- Operating system: Windows 11 Version 2009
+- Architecture: AMD64 (x86-64)
+- Working environment: Local personal computer
+
+**Desktop software**
+
+| Software | Version | Purpose |
+|---|---|---|
+| QGIS | 3.44.12-Solothurn | Spatial data inspection, geometry verification and visualisation |
+| GeoDa | 1.22.1 | Spatial weights construction and regionalisation troubleshooting |
+
+**QGIS software dependencies**
+
+| Library | Version |
+|---|---|
+| Qt | 5.15.13 |
+| Python | 3.12.13 |
+| GDAL | 3.13.1 |
+| PROJ | 9.8.1 |
+| GEOS | 3.14.1-CAPI-1.20.5 |
+| SQLite | 3.53.2 |
+| PDAL | 2.10.0 |
+| SpatiaLite | 5.1.0 |
+| EPSG Registry | v12.029 (2025-10-02) |
+
+QGIS code revision: `916a9ec9ae7`
+
+**Software utilisation**
+
+QGIS was used to inspect the spatial structure and geometry of the original datasets.
+
+GeoDa Desktop was used as an alternative implementation to investigate regionalisation execution failures encountered in PyGeoDa. An ARiSeL execution attempt was discontinued following a warning regarding incomplete spatial connectivity.
+
+**Reproducibility considerations**
+
+The desktop applications were used primarily for spatial data inspection and methodological troubleshooting. Equivalence between the attempted GeoDa Desktop ARiSeL configuration and the original Python implementation was not established.
+
+The Python installation bundled with QGIS is separate from the dedicated Python reproduction environment.
+
+**Configuration recorded:** 16 December 2026.
+
+**Environment update — 16 December 2026**
+
+Matplotlib 3.7.5 was installed in the reconstructed CRIB Python environment to support the generation of regionalisation maps and execution time figures.
+
+The following package versions were verified after installation:
+
+- Matplotlib: 3.7.5
+- NumPy: 1.23.5
+- GeoPandas: 0.11.1
+- Pandas: 1.4.4
+- SciPy: 1.10.1
+
+The existing versions of NumPy, GeoPandas, Pandas and SciPy remained unchanged. The Python dependency inventory was regenerated to include Matplotlib and its additional dependencies. Full dependency compatibility has not yet been confirmed through pip check.
+
+
+Important:
+
+The Python dependencies associated with each computational environment were exported on 16 December 2026 and archived alongside this document:
+
+- `requirements_crib_reproduction.txt`
+- `requirements_crib_global.txt`
+- `requirements_windows_reproduction.txt`
+
+These files record the installed Python packages and their versions. They do not constitute complete snapshots of the operating systems, hardware configurations or native software dependencies.
+
+The computational environment used for the independent replication will be documented following integration of the replication materials.
 

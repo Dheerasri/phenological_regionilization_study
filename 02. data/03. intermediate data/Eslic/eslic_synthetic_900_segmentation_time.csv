@@ -1,0 +1,2 @@
+"dataset","original_units","requested_supercells","generated_supercells","compactness","step","temporal_attributes","execution_time_seconds","timing_scope","identical_labels","identical_centres","identical_attributes"
+"synthetic_900",900,450,178,0.1,2,72,0.05600000000004,"Internal segmentation only",TRUE,TRUE,TRUE

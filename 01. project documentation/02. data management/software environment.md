@@ -305,3 +305,35 @@ We retained the existing package versions to avoid disrupting the working reprod
 
 The `requirements_crib_reproduction.txt` file was regenerated to capture the updated Python environment.
 
+Environment E
+
+### SCSC Environment Extension — 18 December 2026
+
+The existing R 4.2.1 reproduction environment was extended to support Spatially Constrained Spectral Clustering.
+
+**Library location:** `/home/jovyan/phenoregion_reproduction/R_library`
+
+| Package | Version | Status |
+|---|---|---|
+| speCluster | 0.0.1 | Installed from GitHub |
+| geigen | 2.4 | Newly installed |
+| rARPACK | 0.11.0 | Newly installed |
+| RSpectra | 0.16.1 | Available |
+| ggplot2 | 3.3.6 | Retained |
+| spdep | 1.2.7 | Retained |
+| maps | 3.4.0 | Retained |
+| Matrix | 1.5.1 | Retained |
+| remotes | 2.4.2 | Installation utility |
+
+**speCluster source repository:** https://github.com/jsta/speCluster
+
+**Source commit:** `a1c2dd206d4109f1b27e8fb5ea07c458741a7f54`
+
+The package was installed using remotes::install_github() with dependency installation and package upgrades disabled.
+
+The original study documented speCluster 0.0.1 and ggplot2 4.0.0. The speCluster version was matched, while ggplot2 3.3.6 was retained. The original speCluster commit was unspecified.
+
+All required SCSC functions were successfully loaded and validated through execution of the Synthetic 900 configurations.
+
+The produceU() function generated memory warnings during spectral embedding. All five configurations completed successfully, although peak memory consumption was not measured.
+

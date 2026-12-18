@@ -1,0 +1,2 @@
+"dataset","total_raster_cells","original_units","nodata_cells","requested_supercells","generated_supercells","compactness","step","temporal_features","execution_seconds","recovered_pixels","original_coverage_percent","corrected_coverage_percent","correction_seconds","timing_scope","implementation","timing_limitation"
+"argentine_chaco",3294,1845,1449,450,206,0.1,3,24,0.238,5,99.7289972899729,100,NA,"Original wrapper including polygon assembly","Original wrapper with boundary pixel correction","Corrective post-processing excluded"

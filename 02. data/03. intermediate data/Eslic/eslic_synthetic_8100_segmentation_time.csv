@@ -1,0 +1,2 @@
+"dataset","original_units","requested_supercells","generated_supercells","compactness","temporal_attributes","reduction_percentage","execution_seconds","timing_scope","implementation"
+"synthetic_8100",8100,450,308,0.1,72,96.1975308641975,0.530999999999992,"Original supercells function including polygon assembly","Original supercells wrapper"

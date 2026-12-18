@@ -22,3 +22,6 @@ six==1.17.0
 threadpoolctl==3.5.0
 tzdata==2026.6
 zipp==3.20.2
+pywinauto==0.6.9
+pywin32==311
+comtypes==1.4.12

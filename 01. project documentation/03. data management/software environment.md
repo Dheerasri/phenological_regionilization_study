@@ -193,6 +193,23 @@ The principal regionalisation dependencies were consistent with those installed 
 ARiSeL execution difficulties persisted across both computing environments.
 
 **Configuration verified:** 16 December 2026.
+### Additional Dependencies — GeoDa GUI Automation
+
+**Date added:** 18 December 2026
+
+| Package | Version | Purpose |
+|---|---|---|
+| pywinauto | 0.6.9 | GUI window and control identification |
+| pywin32 | 311 | Windows messaging and result-window detection |
+| comtypes | 1.4.12 | Windows automation dependency |
+
+These packages were installed in the existing local Windows Python reproduction environment:
+
+`C:\Users\Dell\phenoregion_reproduction`
+
+The additional dependencies support automated wall-clock timing of Spatial K-Means execution in GeoDa. They do not modify the clustering algorithm itself.
+
+Timing measurements include GUI overhead and result-window detection latency and are therefore not directly equivalent to algorithm-only execution times measured on CRIB.
 
 
 

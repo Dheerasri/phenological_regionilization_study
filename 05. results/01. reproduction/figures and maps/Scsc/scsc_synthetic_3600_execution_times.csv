@@ -1,0 +1,6 @@
+"regions","execution_seconds","user_seconds","system_seconds","timing_scope"
+6,177.845,174.552,1.213,"Complete speCluster function call"
+7,176.121,172.494,1.154,"Complete speCluster function call"
+8,176.985,174.679,0.728999999999999,"Complete speCluster function call"
+9,175.506,173.421,0.581,"Complete speCluster function call"
+10,177.644,175.239,0.663999999999998,"Complete speCluster function call"

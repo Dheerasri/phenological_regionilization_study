@@ -1,0 +1,2 @@
+"dataset","original_units","requested_supercells","generated_supercells","compactness","step","temporal_attributes","reduction_percentage","execution_seconds","timing_scope","implementation"
+"mount_kenya",896,450,205,0.1,2,24,77.1205357142857,0.02800000000002,"Internal segmentation only","Internal run_slic with reconstructed polygon assembly"

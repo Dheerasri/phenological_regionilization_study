@@ -1,0 +1,22 @@
+Dataset,Clusters,Comparison,Scenario_A,Scenario_B,Spearman_rho,P_value,Methods_compared,Interpretation
+synthetic_3600,6,Runtime inclusion sensitivity,A_Reduced_with_runtime,B_Quality_only,0.6,0.20799999999999982,6,Descriptive ranking sensitivity
+synthetic_3600,6,Adjacency sensitivity with runtime,A_Reduced_with_runtime,C_Reduced_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,6,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,6,Runtime sensitivity using polygon JCR,C_Reduced_polygon_JCR,D_Quality_polygon_JCR,0.6,0.20799999999999982,6,Descriptive ranking sensitivity
+synthetic_3600,7,Runtime inclusion sensitivity,A_Reduced_with_runtime,B_Quality_only,0.6571428571428573,0.15617492711370237,6,Descriptive ranking sensitivity
+synthetic_3600,7,Adjacency sensitivity with runtime,A_Reduced_with_runtime,C_Reduced_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,7,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,7,Runtime sensitivity using polygon JCR,C_Reduced_polygon_JCR,D_Quality_polygon_JCR,0.6571428571428573,0.15617492711370237,6,Descriptive ranking sensitivity
+synthetic_3600,8,Runtime inclusion sensitivity,A_Reduced_with_runtime,B_Quality_only,0.6571428571428573,0.15617492711370237,6,Descriptive ranking sensitivity
+synthetic_3600,8,Adjacency sensitivity with runtime,A_Reduced_with_runtime,C_Reduced_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,8,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,8,Runtime sensitivity using polygon JCR,C_Reduced_polygon_JCR,D_Quality_polygon_JCR,0.6571428571428573,0.15617492711370237,6,Descriptive ranking sensitivity
+synthetic_3600,9,Runtime inclusion sensitivity,A_Reduced_with_runtime,B_Quality_only,0.942857142857143,0.004804664723032055,6,Descriptive ranking sensitivity
+synthetic_3600,9,Adjacency sensitivity with runtime,A_Reduced_with_runtime,C_Reduced_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,9,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,9,Runtime sensitivity using polygon JCR,C_Reduced_polygon_JCR,D_Quality_polygon_JCR,0.942857142857143,0.004804664723032055,6,Descriptive ranking sensitivity
+synthetic_3600,10,Runtime inclusion sensitivity,A_Reduced_with_runtime,B_Quality_only,0.942857142857143,0.004804664723032055,6,Descriptive ranking sensitivity
+synthetic_3600,10,Adjacency sensitivity with runtime,A_Reduced_with_runtime,C_Reduced_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,10,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive ranking sensitivity
+synthetic_3600,10,Runtime sensitivity using polygon JCR,C_Reduced_polygon_JCR,D_Quality_polygon_JCR,0.942857142857143,0.004804664723032055,6,Descriptive ranking sensitivity
+synthetic_3600,10,Original vs reproduced runtime ranking,Original reported runtime,Reproduced runtime,1.0,0.0,6,Descriptive; timing scopes differ

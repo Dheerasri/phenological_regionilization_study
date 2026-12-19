@@ -1,0 +1,20 @@
+Dataset,File,Category,DPI,Size_bytes
+synthetic_3600,synthetic_3600_chi_comparison.png,Metric comparison,300,199484
+synthetic_3600,synthetic_3600_jcr_comparison.png,Metric comparison,300,214576
+synthetic_3600,synthetic_3600_pci_comparison.png,Metric comparison,300,238374
+synthetic_3600,synthetic_3600_execution_time_seconds_comparison.png,Metric comparison,300,130720
+synthetic_3600,synthetic_3600_all_metrics.png,Combined metrics,300,578765
+synthetic_3600,synthetic_3600_original_reproduced_runtime.png,Runtime comparison,300,122775
+synthetic_3600,synthetic_3600_topsis_scenarios.png,TOPSIS scores,300,269223
+synthetic_3600,synthetic_3600_topsis_rank_stability.png,TOPSIS ranks,300,277903
+synthetic_3600,synthetic_3600_runtime_sensitivity.png,Runtime weight sensitivity,300,463433
+synthetic_3600,synthetic_3600_runtime_rank_sensitivity.png,Runtime weight sensitivity,300,245663
+synthetic_3600,synthetic_3600_spearman_correlation.png,Spearman correlation,300,178919
+synthetic_3600,synthetic_3600_jcr_adjacency_sensitivity.png,Adjacency sensitivity,300,285663
+synthetic_3600,synthetic_3600_reproduced_maps_k6.png,Regionalisation maps,300,156180
+synthetic_3600,synthetic_3600_reproduced_maps_k7.png,Regionalisation maps,300,153597
+synthetic_3600,synthetic_3600_reproduced_maps_k8.png,Regionalisation maps,300,157914
+synthetic_3600,synthetic_3600_reproduced_maps_k9.png,Regionalisation maps,300,158654
+synthetic_3600,synthetic_3600_reproduced_maps_k10.png,Regionalisation maps,300,157823
+synthetic_3600,synthetic_3600_existing_cluster_attribute.png,Reference attribute inspection,300,88175
+synthetic_3600,synthetic_3600_metric_availability.png,Evaluation coverage,300,82548

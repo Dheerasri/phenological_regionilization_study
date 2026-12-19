@@ -1,0 +1,121 @@
+Dataset,Clusters,Scenario,Method,TOPSIS_score,Rank,Number_of_criteria,Criteria,Runtime_weight
+synthetic_3600,6,A_Reduced_with_runtime,ARiSeL,0.3430222643819353,5,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,A_Reduced_with_runtime,REDCAP,0.885212503827749,3,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,A_Reduced_with_runtime,SKATER,0.8866954710387898,2,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,A_Reduced_with_runtime,ESLIC,0.8378137312027256,4,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,A_Reduced_with_runtime,SKM,0.9863950676484582,1,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,A_Reduced_with_runtime,SCSC,0.01207249177435904,6,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,B_Quality_only,ARiSeL,0.7157489195523886,2,3,CHI; JCR; PCI,0.0
+synthetic_3600,6,B_Quality_only,REDCAP,0.5941931304389974,3,3,CHI; JCR; PCI,0.0
+synthetic_3600,6,B_Quality_only,SKATER,0.5828821130975816,4,3,CHI; JCR; PCI,0.0
+synthetic_3600,6,B_Quality_only,ESLIC,0.30415950249353785,5,3,CHI; JCR; PCI,0.0
+synthetic_3600,6,B_Quality_only,SKM,0.9564568121848372,1,3,CHI; JCR; PCI,0.0
+synthetic_3600,6,B_Quality_only,SCSC,0.04354318781516277,6,3,CHI; JCR; PCI,0.0
+synthetic_3600,6,C_Reduced_polygon_JCR,ARiSeL,0.3430222643819353,5,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,C_Reduced_polygon_JCR,REDCAP,0.885212503827749,3,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,C_Reduced_polygon_JCR,SKATER,0.8866954710387898,2,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,C_Reduced_polygon_JCR,ESLIC,0.8378137312027256,4,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,C_Reduced_polygon_JCR,SKM,0.9863950676484582,1,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,C_Reduced_polygon_JCR,SCSC,0.01207249177435904,6,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,6,D_Quality_polygon_JCR,ARiSeL,0.7157489195523886,2,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,6,D_Quality_polygon_JCR,REDCAP,0.5941931304389974,3,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,6,D_Quality_polygon_JCR,SKATER,0.5828821130975816,4,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,6,D_Quality_polygon_JCR,ESLIC,0.30415950249353785,5,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,6,D_Quality_polygon_JCR,SKM,0.9564568121848372,1,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,6,D_Quality_polygon_JCR,SCSC,0.04354318781516277,6,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,7,A_Reduced_with_runtime,ARiSeL,0.3617516097439499,5,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,A_Reduced_with_runtime,REDCAP,0.9203044558938164,3,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,A_Reduced_with_runtime,SKATER,0.9269118809765129,2,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,A_Reduced_with_runtime,ESLIC,0.8680959420589895,4,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,A_Reduced_with_runtime,SKM,0.9869628858895061,1,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,A_Reduced_with_runtime,SCSC,0.011027708517087073,6,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,B_Quality_only,ARiSeL,0.9470749273098491,2,3,CHI; JCR; PCI,0.0
+synthetic_3600,7,B_Quality_only,REDCAP,0.7457235322909633,4,3,CHI; JCR; PCI,0.0
+synthetic_3600,7,B_Quality_only,SKATER,0.7501858263707103,3,3,CHI; JCR; PCI,0.0
+synthetic_3600,7,B_Quality_only,ESLIC,0.33672492883296906,5,3,CHI; JCR; PCI,0.0
+synthetic_3600,7,B_Quality_only,SKM,0.9528037152902953,1,3,CHI; JCR; PCI,0.0
+synthetic_3600,7,B_Quality_only,SCSC,0.04751646840211079,6,3,CHI; JCR; PCI,0.0
+synthetic_3600,7,C_Reduced_polygon_JCR,ARiSeL,0.3617516097439499,5,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,C_Reduced_polygon_JCR,REDCAP,0.9203044558938164,3,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,C_Reduced_polygon_JCR,SKATER,0.9269118809765129,2,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,C_Reduced_polygon_JCR,ESLIC,0.8680959420589895,4,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,C_Reduced_polygon_JCR,SKM,0.9869628858895061,1,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,C_Reduced_polygon_JCR,SCSC,0.011027708517087073,6,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,7,D_Quality_polygon_JCR,ARiSeL,0.9470749273098491,2,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,7,D_Quality_polygon_JCR,REDCAP,0.7457235322909633,4,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,7,D_Quality_polygon_JCR,SKATER,0.7501858263707103,3,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,7,D_Quality_polygon_JCR,ESLIC,0.33672492883296906,5,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,7,D_Quality_polygon_JCR,SKM,0.9528037152902953,1,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,7,D_Quality_polygon_JCR,SCSC,0.04751646840211079,6,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,8,A_Reduced_with_runtime,ARiSeL,0.35486101833762496,5,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,A_Reduced_with_runtime,REDCAP,0.9036973275416363,3,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,A_Reduced_with_runtime,SKATER,0.9101056894771371,2,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,A_Reduced_with_runtime,ESLIC,0.8386543331474697,4,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,A_Reduced_with_runtime,SKM,0.9875865428486115,1,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,A_Reduced_with_runtime,SCSC,0.013412187706622695,6,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,B_Quality_only,ARiSeL,0.7206411693700794,2,3,CHI; JCR; PCI,0.0
+synthetic_3600,8,B_Quality_only,REDCAP,0.6985210336865693,4,3,CHI; JCR; PCI,0.0
+synthetic_3600,8,B_Quality_only,SKATER,0.7035250170348217,3,3,CHI; JCR; PCI,0.0
+synthetic_3600,8,B_Quality_only,ESLIC,0.2663514886949284,5,3,CHI; JCR; PCI,0.0
+synthetic_3600,8,B_Quality_only,SKM,0.9563173026190466,1,3,CHI; JCR; PCI,0.0
+synthetic_3600,8,B_Quality_only,SCSC,0.05085953980835728,6,3,CHI; JCR; PCI,0.0
+synthetic_3600,8,C_Reduced_polygon_JCR,ARiSeL,0.35486101833762496,5,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,C_Reduced_polygon_JCR,REDCAP,0.9036973275416363,3,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,C_Reduced_polygon_JCR,SKATER,0.9101056894771371,2,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,C_Reduced_polygon_JCR,ESLIC,0.8386543331474697,4,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,C_Reduced_polygon_JCR,SKM,0.9875865428486115,1,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,C_Reduced_polygon_JCR,SCSC,0.013412187706622695,6,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,8,D_Quality_polygon_JCR,ARiSeL,0.7206411693700794,2,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,8,D_Quality_polygon_JCR,REDCAP,0.6985210336865693,4,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,8,D_Quality_polygon_JCR,SKATER,0.7035250170348217,3,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,8,D_Quality_polygon_JCR,ESLIC,0.2663514886949284,5,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,8,D_Quality_polygon_JCR,SKM,0.9563173026190466,1,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,8,D_Quality_polygon_JCR,SCSC,0.05085953980835728,6,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,9,A_Reduced_with_runtime,ARiSeL,0.34131080460308894,5,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,A_Reduced_with_runtime,REDCAP,0.9329490011941547,3,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,A_Reduced_with_runtime,SKATER,0.9415802685460269,2,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,A_Reduced_with_runtime,ESLIC,0.869237991408636,4,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,A_Reduced_with_runtime,SKM,0.9887071030761747,1,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,A_Reduced_with_runtime,SCSC,0.012264103736726695,6,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,B_Quality_only,ARiSeL,0.7745491595143498,4,3,CHI; JCR; PCI,0.0
+synthetic_3600,9,B_Quality_only,REDCAP,0.9258153048894946,3,3,CHI; JCR; PCI,0.0
+synthetic_3600,9,B_Quality_only,SKATER,0.9285989894561679,2,3,CHI; JCR; PCI,0.0
+synthetic_3600,9,B_Quality_only,ESLIC,0.40768199327208143,5,3,CHI; JCR; PCI,0.0
+synthetic_3600,9,B_Quality_only,SKM,0.9611037575389169,1,3,CHI; JCR; PCI,0.0
+synthetic_3600,9,B_Quality_only,SCSC,0.04786548012727763,6,3,CHI; JCR; PCI,0.0
+synthetic_3600,9,C_Reduced_polygon_JCR,ARiSeL,0.34131080460308894,5,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,C_Reduced_polygon_JCR,REDCAP,0.9329490011941547,3,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,C_Reduced_polygon_JCR,SKATER,0.9415802685460269,2,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,C_Reduced_polygon_JCR,ESLIC,0.869237991408636,4,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,C_Reduced_polygon_JCR,SKM,0.9887071030761747,1,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,C_Reduced_polygon_JCR,SCSC,0.012264103736726695,6,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,9,D_Quality_polygon_JCR,ARiSeL,0.7745491595143498,4,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,9,D_Quality_polygon_JCR,REDCAP,0.9258153048894946,3,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,9,D_Quality_polygon_JCR,SKATER,0.9285989894561679,2,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,9,D_Quality_polygon_JCR,ESLIC,0.40768199327208143,5,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,9,D_Quality_polygon_JCR,SKM,0.9611037575389169,1,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,9,D_Quality_polygon_JCR,SCSC,0.04786548012727763,6,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,10,A_Reduced_with_runtime,ARiSeL,0.3230125788405148,5,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,A_Reduced_with_runtime,REDCAP,0.8626678115132541,3,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,A_Reduced_with_runtime,SKATER,0.869828136534721,2,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,A_Reduced_with_runtime,ESLIC,0.8000574121143692,4,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,A_Reduced_with_runtime,SKM,0.98832448304572,1,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,A_Reduced_with_runtime,SCSC,0.01360054958758089,6,4,CHI; JCR; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,B_Quality_only,ARiSeL,0.5845271291802175,4,3,CHI; JCR; PCI,0.0
+synthetic_3600,10,B_Quality_only,REDCAP,0.6020996217643153,3,3,CHI; JCR; PCI,0.0
+synthetic_3600,10,B_Quality_only,SKATER,0.6046673692722139,2,3,CHI; JCR; PCI,0.0
+synthetic_3600,10,B_Quality_only,ESLIC,0.2632622463706566,5,3,CHI; JCR; PCI,0.0
+synthetic_3600,10,B_Quality_only,SKM,0.9666684929124234,1,3,CHI; JCR; PCI,0.0
+synthetic_3600,10,B_Quality_only,SCSC,0.04105504455852092,6,3,CHI; JCR; PCI,0.0
+synthetic_3600,10,C_Reduced_polygon_JCR,ARiSeL,0.3230125788405148,5,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,C_Reduced_polygon_JCR,REDCAP,0.8626678115132541,3,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,C_Reduced_polygon_JCR,SKATER,0.869828136534721,2,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,C_Reduced_polygon_JCR,ESLIC,0.8000574121143692,4,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,C_Reduced_polygon_JCR,SKM,0.98832448304572,1,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,C_Reduced_polygon_JCR,SCSC,0.01360054958758089,6,4,CHI; JCR_polygon; PCI; Execution_time_seconds,0.4
+synthetic_3600,10,D_Quality_polygon_JCR,ARiSeL,0.5845271291802175,4,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,10,D_Quality_polygon_JCR,REDCAP,0.6020996217643153,3,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,10,D_Quality_polygon_JCR,SKATER,0.6046673692722139,2,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,10,D_Quality_polygon_JCR,ESLIC,0.2632622463706566,5,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,10,D_Quality_polygon_JCR,SKM,0.9666684929124234,1,3,CHI; JCR_polygon; PCI,0.0
+synthetic_3600,10,D_Quality_polygon_JCR,SCSC,0.04105504455852092,6,3,CHI; JCR_polygon; PCI,0.0

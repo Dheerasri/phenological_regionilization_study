@@ -1,0 +1,7 @@
+Dataset,Method,Clusters,Original_reported_seconds,Reproduced_seconds,Difference_seconds,Difference_percent,Original_to_reproduced_ratio,Directly_comparable,Original_k_convention,Original_runtime_rank,Reproduced_runtime_rank
+synthetic_3600,ARiSeL,10,146.45,127.18062043190002,-19.269379568099964,-13.15765078053941,1.1515119166950276,False,k=10 benchmark convention; dataset-specific timing scope unverified,5.0,5.0
+synthetic_3600,REDCAP,10,6.69,12.73280382156372,6.04280382156372,90.32591661530225,0.5254145193590518,False,k=10 benchmark convention; dataset-specific timing scope unverified,4.0,4.0
+synthetic_3600,SKATER,10,6.01,10.10314679145813,4.09314679145813,68.1056038512168,0.5948641669822369,False,k=10 benchmark convention; dataset-specific timing scope unverified,3.0,3.0
+synthetic_3600,ESLIC,10,0.32,0.617994912981987,0.29799491298198705,93.12341030687095,0.5178036150102212,False,k=10 benchmark convention; dataset-specific timing scope unverified,1.0,1.0
+synthetic_3600,SKM,10,3.05,1.3461633000000006,-1.7038366999999992,-55.86349836065571,2.265698374038275,False,k=10 benchmark convention; dataset-specific timing scope unverified,2.0,2.0
+synthetic_3600,SCSC,10,206.64,177.644,-28.99599999999998,-14.032133178474634,1.1632253270586115,False,k=10 benchmark convention; dataset-specific timing scope unverified,6.0,6.0

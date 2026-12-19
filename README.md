@@ -256,12 +256,6 @@ GitHub will be used for version control and project documentation. Large dataset
 
 
 
-\## Project Status
-
-
-
-
-\*\*Planned outputs:\*\* Reproduction results, replication results for Taibai Mountain, comparative evaluation, research documentation and final geospatial deliverables.
 
 
 

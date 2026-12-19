@@ -1,28 +1,5 @@
 
-# ------------------------------
-# Large geospatial datasets
-# ------------------------------
-*.hdf
-*.h4
-*.tif
-*.tiff
-*.vrt
-*.gpkg
-*.nc
-*.grib
-*.grb
-*.zip
-*.shp
-*.shx
-*.dbf
-*.prj
-*.cpg
-*.gpkg-wal
-*.gpkg-shm
-
-# ------------------------------
-# Temporary and intermediate files
-# ------------------------------
+# Temporary files
 *.tmp
 *.temp
 *.log
@@ -30,10 +7,10 @@
 *.ovr
 *.msi
 *.lock
+*.gpkg-wal
+*.gpkg-shm
 
-# ------------------------------
 # Python
-# ------------------------------
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -43,14 +20,16 @@ env/
 .python-version
 .pyenv/
 
-# ------------------------------
 # Jupyter
-# ------------------------------
 .ipynb_checkpoints/
 
-# ------------------------------
+# R
+.Rhistory
+.RData
+.Ruserdata
+R_library/
+
 # Credentials and secrets
-# ------------------------------
 .env
 .env.*
 !.env.example
@@ -59,14 +38,10 @@ env/
 *secret*
 .urs_cookies
 
-# ------------------------------
 # Operating system
-# ------------------------------
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# ------------------------------
 # Local configuration
-# ------------------------------
 config.local.*

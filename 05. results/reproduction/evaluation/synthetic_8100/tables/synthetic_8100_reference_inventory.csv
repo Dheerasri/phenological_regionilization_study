@@ -1,0 +1,3 @@
+"Dataset","File","Rows","Columns","Bands","Valid_cells_first_band","Distinct_classes","Grid_match","Reference_verified"
+"synthetic_8100","eslic_synthetic_8100_supercell_labels.tif",90,90,1,8100,308,TRUE,FALSE
+"synthetic_8100","synthetic_data_8100_units-1.tif",90,90,72,8100,,TRUE,FALSE

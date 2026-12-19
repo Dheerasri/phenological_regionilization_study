@@ -1,0 +1,7 @@
+Dataset,Method,Aligned_units,Max_feature_difference,Max_centroid_distance,Alignment_method,Validated
+synthetic_8100,ARiSeL,8100,0.0,0.0,Unique raster cell ID,True
+synthetic_8100,REDCAP,8100,0.0,0.0,Unique raster cell ID,True
+synthetic_8100,SKATER,8100,0.0,0.0,Unique raster cell ID,True
+synthetic_8100,ESLIC,8100,0.0,5.206251464550825e-10,Unique raster cell ID,True
+synthetic_8100,SKM,8100,5.551115123125783e-16,1.6463612699567982e-09,Unique raster cell ID,True
+synthetic_8100,SCSC,8100,0.0,0.0,Unique raster cell ID,True

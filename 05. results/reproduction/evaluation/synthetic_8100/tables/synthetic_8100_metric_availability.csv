@@ -1,0 +1,7 @@
+Dataset,Metric,Expected_configurations,Available_scores,Missing_scores,Reason
+synthetic_8100,CHI,30,30,0,Calculated successfully
+synthetic_8100,JCR,30,30,0,Calculated successfully
+synthetic_8100,PCI,30,30,0,Calculated successfully
+synthetic_8100,ARI,30,0,30,No verified reference partitions
+synthetic_8100,V_measure,30,0,30,No verified reference partitions
+synthetic_8100,Execution_time_seconds,30,30,0,Calculated successfully

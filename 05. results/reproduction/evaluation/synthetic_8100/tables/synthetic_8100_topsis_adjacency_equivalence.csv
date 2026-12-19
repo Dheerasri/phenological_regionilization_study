@@ -1,0 +1,11 @@
+Dataset,Clusters,Scenario_A,Scenario_B,Max_score_difference,Identical_ranks,Methods_compared
+synthetic_8100,6,A_Reduced_with_runtime,C_Reduced_polygon_JCR,0.0,True,6
+synthetic_8100,6,B_Quality_only,D_Quality_polygon_JCR,0.0,True,6
+synthetic_8100,7,A_Reduced_with_runtime,C_Reduced_polygon_JCR,0.0,True,6
+synthetic_8100,7,B_Quality_only,D_Quality_polygon_JCR,0.0,True,6
+synthetic_8100,8,A_Reduced_with_runtime,C_Reduced_polygon_JCR,0.0,True,6
+synthetic_8100,8,B_Quality_only,D_Quality_polygon_JCR,0.0,True,6
+synthetic_8100,9,A_Reduced_with_runtime,C_Reduced_polygon_JCR,0.0,True,6
+synthetic_8100,9,B_Quality_only,D_Quality_polygon_JCR,0.0,True,6
+synthetic_8100,10,A_Reduced_with_runtime,C_Reduced_polygon_JCR,0.0,True,6
+synthetic_8100,10,B_Quality_only,D_Quality_polygon_JCR,0.0,True,6

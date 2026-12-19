@@ -1,0 +1,6 @@
+Dataset,Clusters,Comparison,Methods,Spearman_rho,P_value_asymptotic
+synthetic_900,10,Reported vs reproduced - full,6,0.6,0.20799999999999982
+synthetic_900,10,Reported vs reproduced - no runtime,6,0.8116794499134278,0.04985758510134042
+synthetic_900,10,Recalculated vs reproduced - matched,5,0.8720815992723809,0.05385421772754214
+synthetic_900,10,Reproduced - runtime sensitivity,6,0.6571428571428573,0.15617492711370237
+synthetic_900,10,Original reported - runtime sensitivity,6,0.6377481392176932,0.17307111024125976

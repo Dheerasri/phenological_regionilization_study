@@ -1,0 +1,7 @@
+Method,Execution_time_seconds_Original,Execution_time_seconds_Reproduced,Timing_scope,Environment,Runtime_ratio,Directly_comparable
+ARiSeL,14.36,10.097363471984863,Regionalisation function call,CRIB - Python,0.7031590161549348,False
+REDCAP,0.71,1.509467363357544,Regionalisation function call,CRIB - Python,2.126010370926118,False
+SKATER,0.66,1.451073169708252,Regionalisation function call,CRIB - Python,2.1985957116791695,False
+ESLIC,0.12,0.1004511622190475,Internal segmentation + SKATER; partial workflow,CRIB - R and Python,0.8370930184920625,False
+SKM,1.88,0.4220877999999857,GUI trigger to new result window detection,Local Windows - GeoDa,0.22451478723403495,False
+SCSC,4.96,4.03599999999994,Complete speCluster function call,CRIB - R,0.8137096774193427,False

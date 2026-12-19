@@ -1,0 +1,30 @@
+Method,Rank_First,TOPSIS_score_First,Rank_Second,TOPSIS_score_Second,Comparison,Rank_change
+ESLIC,1,0.9731693260229406,4,0.7448550419605573,Reported vs reproduced - full,3
+SKATER,2,0.959517178743632,2,0.8371359620259865,Reported vs reproduced - full,0
+REDCAP,3,0.9566346097167971,1,0.8393892866004785,Reported vs reproduced - full,-2
+SKM,4,0.7677220858315541,3,0.8132726753830917,Reported vs reproduced - full,-1
+SCSC,5,0.5656658729291826,5,0.4971226072662664,Reported vs reproduced - full,0
+ARiSeL,6,0.25386956133907373,6,0.26641975759272307,Reported vs reproduced - full,0
+REDCAP,1,0.9457330233358597,1,0.7773362091874559,Reported vs reproduced - no runtime,0
+SKATER,1,0.9457330233358597,2,0.7570572748177669,Reported vs reproduced - no runtime,1
+ESLIC,2,0.9247811783441381,5,0.33595913463882376,Reported vs reproduced - no runtime,3
+ARiSeL,3,0.8179663312140627,3,0.6586535817952083,Reported vs reproduced - no runtime,0
+SKM,4,0.42830038818585664,4,0.5927805060855703,Reported vs reproduced - no runtime,0
+SCSC,5,0.05476176107644129,6,0.05330188383698848,Reported vs reproduced - no runtime,1
+REDCAP,1,0.9429935670069319,1,0.9445945029236256,Recalculated vs reproduced - matched,0
+SKATER,1,0.9429935670069319,2,0.936587429067262,Recalculated vs reproduced - matched,1
+ESLIC,2,0.9247068595654105,4,0.36913139863109257,Recalculated vs reproduced - matched,2
+ARiSeL,3,0.8149276341182659,3,0.7858192446055298,Recalculated vs reproduced - matched,0
+SCSC,4,0.05373955837967665,5,0.0533047107706032,Recalculated vs reproduced - matched,1
+REDCAP,1,0.8393892866004785,1,0.7773362091874559,Reproduced - runtime sensitivity,0
+SKATER,2,0.8371359620259865,2,0.7570572748177669,Reproduced - runtime sensitivity,0
+SKM,3,0.8132726753830917,4,0.5927805060855703,Reproduced - runtime sensitivity,1
+ESLIC,4,0.7448550419605573,5,0.33595913463882376,Reproduced - runtime sensitivity,1
+SCSC,5,0.4971226072662664,6,0.05330188383698848,Reproduced - runtime sensitivity,1
+ARiSeL,6,0.26641975759272307,3,0.6586535817952083,Reproduced - runtime sensitivity,-3
+ESLIC,1,0.9731693260229406,2,0.9247811783441381,Original reported - runtime sensitivity,1
+SKATER,2,0.959517178743632,1,0.9457330233358597,Original reported - runtime sensitivity,-1
+REDCAP,3,0.9566346097167971,1,0.9457330233358597,Original reported - runtime sensitivity,-2
+SKM,4,0.7677220858315541,4,0.42830038818585664,Original reported - runtime sensitivity,0
+SCSC,5,0.5656658729291826,5,0.05476176107644129,Original reported - runtime sensitivity,0
+ARiSeL,6,0.25386956133907373,3,0.8179663312140627,Original reported - runtime sensitivity,-3

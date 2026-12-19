@@ -337,3 +337,45 @@ All required SCSC functions were successfully loaded and validated through execu
 
 The produceU() function generated memory warnings during spectral embedding. All five configurations completed successfully, although peak memory consumption was not measured.
 
+### Synthetic 900 evaluation environment — 19 December 2026
+
+**Python — Global CRIB environment**
+
+- Python 3.8.10
+- NumPy 1.23.3
+- pandas 1.4.4
+- GeoPandas 0.11.1
+- scikit-learn 1.1.1
+- SciPy 1.8.1
+- libpysal 4.6.2
+- Rasterio 1.3.2
+
+TOPSIS was implemented using NumPy and SciPy without installing scikit-criteria.
+
+An OpenMP static TLS allocation error occurred during the comparative visualisation workflow when importing scikit-learn. The contingency matrix was implemented using NumPy as a compatibility workaround. No Python packages were modified.
+
+**R — CRIB project-specific library**
+
+- R 4.2.1
+- landscapemetrics 2.2.1
+- sabre 0.4.3
+- raster 3.6.3
+- terra 1.6.17
+- sf 1.0.8
+- remotes 2.4.2
+
+Newly installed dependencies:
+
+- S7 1.0.1
+- nanonext 1.10.4
+- lobstr 1.2.2
+- mirai 2.7.4
+- carrier 0.4.0
+- entropy 1.3.2
+
+Packages were installed in:
+
+`/home/jovyan/phenoregion_reproduction/R_library`
+
+The existing project-specific library was retained. No full environment isolation or dependency lockfile was established.
+

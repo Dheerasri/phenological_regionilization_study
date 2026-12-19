@@ -1,0 +1,18 @@
+Dataset,Clusters,Comparison,Direct_ARI,Matched_pixels,Mismatched_pixels,Exact_partition
+synthetic_900,6,Original REDCAP vs Reproduced SKATER,1.0,900,0,True
+synthetic_900,6,Original REDCAP vs Reproduced REDCAP,0.9865681260767211,896,4,False
+synthetic_900,6,Reproduced REDCAP vs Reproduced SKATER,0.9865681260767211,896,4,False
+synthetic_900,6,Original REDCAP vs Original SKATER,1.0,900,0,True
+synthetic_900,7,Original REDCAP vs Reproduced SKATER,1.0,900,0,True
+synthetic_900,7,Original REDCAP vs Reproduced REDCAP,0.9865141608310727,896,4,False
+synthetic_900,7,Reproduced REDCAP vs Reproduced SKATER,0.9865141608310727,896,4,False
+synthetic_900,8,Original REDCAP vs Reproduced SKATER,1.0,900,0,True
+synthetic_900,8,Original REDCAP vs Reproduced REDCAP,0.986903480313653,896,4,False
+synthetic_900,8,Reproduced REDCAP vs Reproduced SKATER,0.986903480313653,896,4,False
+synthetic_900,9,Original REDCAP vs Reproduced SKATER,1.0,900,0,True
+synthetic_900,9,Original REDCAP vs Reproduced REDCAP,0.9868034079067799,896,4,False
+synthetic_900,9,Reproduced REDCAP vs Reproduced SKATER,0.9868034079067799,896,4,False
+synthetic_900,10,Original REDCAP vs Reproduced SKATER,1.0,900,0,True
+synthetic_900,10,Original REDCAP vs Reproduced REDCAP,0.9865067157076898,896,4,False
+synthetic_900,10,Reproduced REDCAP vs Reproduced SKATER,0.9865067157076898,896,4,False
+synthetic_900,10,Original REDCAP vs Original SKATER,1.0,900,0,True

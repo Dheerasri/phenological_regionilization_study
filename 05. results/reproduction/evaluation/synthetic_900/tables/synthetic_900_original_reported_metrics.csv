@@ -1,0 +1,7 @@
+Dataset,Method,Clusters,CHI,JCR,PCI,ARI,V_measure,Execution_time_seconds
+synthetic_900,ARiSeL,10,2143,0.8,86.89,0.9741,0.97,14.36
+synthetic_900,REDCAP,10,2958,0.81,85.54,0.9695,0.95,0.71
+synthetic_900,SKATER,10,2958,0.81,85.54,0.9695,0.95,0.66
+synthetic_900,ESLIC,10,2728,0.81,85.56,0.9625,0.96,0.12
+synthetic_900,SKM,10,2425,0.81,90.79,0.4306,0.74,1.88
+synthetic_900,SCSC,10,639,0.86,91.38,0.2786,0.6,4.96

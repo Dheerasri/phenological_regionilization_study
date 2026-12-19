@@ -1,0 +1,7 @@
+Dataset,Method,Source,Aligned_units,Configurations,Max_feature_difference,Max_coordinate_difference,Alignment_method,Validated
+chaco,ARiSeL,arisel_argentine_chaco_points.gpkg,1845,5,0.0,0.0,Original id and raster-centre correspondence,True
+chaco,REDCAP,redcap_argentine_chaco_points.gpkg,1845,5,0.0,0.0,Original id and raster-centre correspondence,True
+chaco,SKATER,skater_argentine_chaco_points.gpkg,1845,5,0.0,0.0,Original id and raster-centre correspondence,True
+chaco,ESLIC,eslic_argentine_chaco_polygons.gpkg,1845,5,0.0,6.394884621840902e-14,Original id and raster-centre correspondence,True
+chaco,SKM,skm_argentine_chaco_points.gpkg,1845,5,5.551115123125783e-16,0.0,Original id and raster-centre correspondence,True
+chaco,SCSC,scsc_argentine_chaco_points.gpkg,1845,5,0.0,0.0,Original id and raster-centre correspondence,True

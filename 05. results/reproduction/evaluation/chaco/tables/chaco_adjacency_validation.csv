@@ -1,0 +1,5 @@
+Dataset,Graph,Directed_connections,Connected_components,Islands,Missing_grid_edges,Additional_edges,Evaluation_role,JCR_available
+chaco,Eight-neighbour grid,14212,1,0,0,0,Primary JCR,True
+chaco,Distance band 0.12 degrees,14212,1,0,0,0,Equivalent graph validation,True
+chaco,Exact shared polygon vertices,0,1845,1845,14212,0,Diagnostic only; JCR undefined,False
+chaco,Rounded polygon vertices 12 dp,14212,1,0,0,0,Supplementary polygon JCR,True

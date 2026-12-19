@@ -1,0 +1,29 @@
+Dataset,Filename,Category,Description,Width_pixels,Height_pixels,DPI,Bytes,Validated
+chaco,chaco_chi_comparison.png,Metric comparison,Calinski–Harabasz Index across all 30 configurations,2113,1406,300,153202,True
+chaco,chaco_jcr_comparison.png,Metric comparison,Join Count Ratio across all 30 configurations,2074,1406,300,107438,True
+chaco,chaco_pci_comparison.png,Metric comparison,Patch Cohesion Index across all 30 configurations,2087,1406,300,122225,True
+chaco,chaco_ari_comparison.png,Metric comparison,Adjusted Rand Index across all 30 configurations,2074,1406,300,126881,True
+chaco,chaco_v_measure_comparison.png,Metric comparison,V-measure across all 30 configurations,2074,1406,300,109036,True
+chaco,chaco_execution_time_seconds_comparison.png,Metric comparison,Recorded runtime (s) across all 30 configurations,2079,1417,300,112275,True
+chaco,chaco_all_metrics.png,Metric dashboard,Six primary metrics; REF reference classification,4470,2660,300,434589,True
+chaco,chaco_homogeneity_completeness.png,Reference agreement,Homogeneity and completeness for both references,3570,2660,300,303710,True
+chaco,chaco_reference_pci_comparison.png,Reference comparison,Regionalisation PCI against REF and CODIGO cohesion,2333,1475,300,233155,True
+chaco,chaco_topsis_scenarios.png,TOPSIS,All six TOPSIS scenarios across k=6–10,4470,2660,300,402774,True
+chaco,chaco_topsis_rank_stability.png,TOPSIS,Method ranks across scenarios and cluster counts,4470,2660,300,469086,True
+chaco,chaco_runtime_sensitivity.png,Runtime sensitivity,TOPSIS score under runtime weights of 0–40%,5670,2369,300,775552,True
+chaco,chaco_runtime_rank_sensitivity.png,Runtime sensitivity,Rank under runtime weights of 0–40%,5670,2369,300,510896,True
+chaco,chaco_spearman_correlation.png,Rank correlation,Spearman rank correlations for six scenario comparisons,2903,1618,300,191635,True
+chaco,chaco_jcr_adjacency_sensitivity.png,Adjacency sensitivity,Identical JCR under grid and rounded polygon adjacency,1710,1404,300,107098,True
+chaco,chaco_topsis_adjacency_sensitivity.png,Adjacency sensitivity,TOPSIS score equivalence under alternative adjacency,2782,1496,300,148478,True
+chaco,chaco_adjacency_graph_comparison.png,Adjacency diagnostics,Exact graph failure and equivalent corrected graphs,3570,1485,300,177383,True
+chaco,chaco_polygon_precision_sensitivity.png,Adjacency diagnostics,Temporary vertex rounding sensitivity; geometry unchanged,2372,1404,300,135301,True
+chaco,chaco_expert_reference_maps.png,Expert reference maps,Five-zone REF and four-class CODIGO classifications,3415,2106,300,139568,True
+chaco,chaco_reproduced_maps_k6.png,Regionalisation maps,Six reproduced regionalisations at k=6,4216,2978,300,246628,True
+chaco,chaco_reproduced_maps_k7.png,Regionalisation maps,Six reproduced regionalisations at k=7,4216,2978,300,249949,True
+chaco,chaco_reproduced_maps_k8.png,Regionalisation maps,Six reproduced regionalisations at k=8,4216,2978,300,251497,True
+chaco,chaco_reproduced_maps_k9.png,Regionalisation maps,Six reproduced regionalisations at k=9,4216,2978,300,249350,True
+chaco,chaco_reproduced_maps_k10.png,Regionalisation maps,Six reproduced regionalisations at k=10,4216,2978,300,250163,True
+chaco,chaco_reference_agreement.png,Reference agreement,ARI and V-measure under both reference classifications,3570,2660,300,294483,True
+chaco,chaco_reference_metric_sensitivity.png,Reference sensitivity,Changes in agreement metrics caused by reference choice,3570,2660,300,557871,True
+chaco,chaco_topsis_reference_sensitivity.png,Reference sensitivity,Reference-related TOPSIS score and rank changes,3570,2660,300,494631,True
+chaco,chaco_metric_availability.png,Metric availability,Availability of primary and secondary evaluation metrics,2970,2985,300,290358,True

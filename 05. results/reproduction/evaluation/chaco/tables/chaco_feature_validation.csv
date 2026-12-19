@@ -1,0 +1,5 @@
+Dataset,Source,Spatial_units,Temporal_features,Max_feature_difference,Max_coordinate_difference,Validated
+chaco,chaco_data-1.gpkg,1845,24.0,0.0,6.394884621840902e-14,True
+chaco,chaco_point_data-1.csv,1845,24.0,5.551115123125783e-16,,True
+chaco,chaco_point_coords-1.csv,1845,,,0.0,True
+chaco,chaco_data-1.tiff,1845,24.0,0.0,4.334310688136611e-13,True

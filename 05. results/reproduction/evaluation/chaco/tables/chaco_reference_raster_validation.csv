@@ -1,0 +1,3 @@
+"Dataset","Reference_attribute","File","Rows","Columns","Valid_cells","Distinct_classes","Vector_assignments_match","Grid_validated","Coverage_percent"
+"chaco","REF","chaco_expert_reference.tif",54,61,1845,5,TRUE,TRUE,100
+"chaco","CODIGO","chaco_codigo_reference.tif",54,61,1845,4,TRUE,TRUE,100

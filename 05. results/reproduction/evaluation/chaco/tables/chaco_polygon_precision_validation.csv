@@ -1,0 +1,9 @@
+Dataset,Decimal_places,Directed_connections,Missing_grid_edges,Additional_edges,Identical_to_grid,Selected_precision
+chaco,15,0,14212,0,False,False
+chaco,12,14212,0,0,True,True
+chaco,10,14212,0,0,True,False
+chaco,8,14212,0,0,True,False
+chaco,6,14212,0,0,True,False
+chaco,4,14212,0,0,True,False
+chaco,3,14212,0,0,True,False
+chaco,2,14212,0,0,True,False

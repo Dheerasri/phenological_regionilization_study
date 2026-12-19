@@ -1,0 +1,10 @@
+Dataset,Reference_attribute,Reference_ID,Vegetation_description,Source_polygons,Spatial_units,Source,Role
+chaco,REF,1,Bosque de xerofitas con Schinopsis lorentzii,1,488,chaco_reference.shp,Primary
+chaco,REF,2,"Bosque de xerofitas con Schinopsis balansae y Schinopsis lorentzii, y Pastizal",1,486,chaco_reference.shp,Primary
+chaco,REF,3,"Bosque de xerofitas con Schinopsis balansae y Schinopsis lorentzii, y Pastizal",1,96,chaco_reference.shp,Primary
+chaco,REF,4,"Mosaico de Bosque de xerofitas, de mesofitas, Sabana y Selva de albardon",1,408,chaco_reference.shp,Primary
+chaco,REF,5,Pastizal de Spartina spartinae,1,367,chaco_reference.shp,Primary
+chaco,CODIGO,12,Bosque de xerofitas con Schinopsis lorentzii,1,488,chaco_reference.shp,Sensitivity
+chaco,CODIGO,13,"Bosque de xerofitas con Schinopsis balansae y Schinopsis lorentzii, y Pastizal",2,582,chaco_reference.shp,Sensitivity
+chaco,CODIGO,15,"Mosaico de Bosque de xerofitas, de mesofitas, Sabana y Selva de albardon",1,408,chaco_reference.shp,Sensitivity
+chaco,CODIGO,16,Pastizal de Spartina spartinae,1,367,chaco_reference.shp,Sensitivity

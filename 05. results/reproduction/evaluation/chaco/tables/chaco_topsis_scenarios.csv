@@ -1,0 +1,181 @@
+Dataset,Scenario,Reference_attribute,Adjacency,Method,Clusters,TOPSIS,Rank,Runtime_included
+chaco,A_Full_with_runtime,REF,Grid,ARiSeL,6,0.22345162337589286,6,True
+chaco,A_Full_with_runtime,REF,Grid,ESLIC,6,0.7379625577782388,2,True
+chaco,A_Full_with_runtime,REF,Grid,REDCAP,6,0.6674658993322745,4,True
+chaco,A_Full_with_runtime,REF,Grid,SCSC,6,0.38506059594916797,5,True
+chaco,A_Full_with_runtime,REF,Grid,SKATER,6,0.738872997555131,1,True
+chaco,A_Full_with_runtime,REF,Grid,SKM,6,0.6986205579715506,3,True
+chaco,A_Full_with_runtime,REF,Grid,ARiSeL,7,0.21598236916375466,6,True
+chaco,A_Full_with_runtime,REF,Grid,ESLIC,7,0.7444713847093335,2,True
+chaco,A_Full_with_runtime,REF,Grid,REDCAP,7,0.6849401672011132,4,True
+chaco,A_Full_with_runtime,REF,Grid,SCSC,7,0.3247236882305583,5,True
+chaco,A_Full_with_runtime,REF,Grid,SKATER,7,0.7421191977566909,3,True
+chaco,A_Full_with_runtime,REF,Grid,SKM,7,0.7495541033117011,1,True
+chaco,A_Full_with_runtime,REF,Grid,ARiSeL,8,0.24638179676428215,6,True
+chaco,A_Full_with_runtime,REF,Grid,ESLIC,8,0.7402789736842053,2,True
+chaco,A_Full_with_runtime,REF,Grid,REDCAP,8,0.6891305030533853,4,True
+chaco,A_Full_with_runtime,REF,Grid,SCSC,8,0.2964455619136622,5,True
+chaco,A_Full_with_runtime,REF,Grid,SKATER,8,0.7358785460573717,3,True
+chaco,A_Full_with_runtime,REF,Grid,SKM,8,0.7642001529294541,1,True
+chaco,A_Full_with_runtime,REF,Grid,ARiSeL,9,0.22888696312109794,6,True
+chaco,A_Full_with_runtime,REF,Grid,ESLIC,9,0.7418898849433861,3,True
+chaco,A_Full_with_runtime,REF,Grid,REDCAP,9,0.7266119025450227,4,True
+chaco,A_Full_with_runtime,REF,Grid,SCSC,9,0.31616405406185055,5,True
+chaco,A_Full_with_runtime,REF,Grid,SKATER,9,0.7431516413034274,2,True
+chaco,A_Full_with_runtime,REF,Grid,SKM,9,0.75443343653147,1,True
+chaco,A_Full_with_runtime,REF,Grid,ARiSeL,10,0.2273986608390101,6,True
+chaco,A_Full_with_runtime,REF,Grid,ESLIC,10,0.7371125184313674,3,True
+chaco,A_Full_with_runtime,REF,Grid,REDCAP,10,0.7216778648206633,4,True
+chaco,A_Full_with_runtime,REF,Grid,SCSC,10,0.3052725803671192,5,True
+chaco,A_Full_with_runtime,REF,Grid,SKATER,10,0.7384234400090087,2,True
+chaco,A_Full_with_runtime,REF,Grid,SKM,10,0.7531461113681733,1,True
+chaco,B_Quality_only,REF,Grid,ARiSeL,6,0.47129760876471766,5,False
+chaco,B_Quality_only,REF,Grid,ESLIC,6,0.49502511406372135,3,False
+chaco,B_Quality_only,REF,Grid,REDCAP,6,0.2645337784469255,6,False
+chaco,B_Quality_only,REF,Grid,SCSC,6,0.5180054158351822,1,False
+chaco,B_Quality_only,REF,Grid,SKATER,6,0.5127396388566148,2,False
+chaco,B_Quality_only,REF,Grid,SKM,6,0.4819945841648178,4,False
+chaco,B_Quality_only,REF,Grid,ARiSeL,7,0.47854740522829586,4,False
+chaco,B_Quality_only,REF,Grid,ESLIC,7,0.5043355173828018,3,False
+chaco,B_Quality_only,REF,Grid,REDCAP,7,0.28609188201912716,6,False
+chaco,B_Quality_only,REF,Grid,SCSC,7,0.3964703967941076,5,False
+chaco,B_Quality_only,REF,Grid,SKATER,7,0.5100082077243624,2,False
+chaco,B_Quality_only,REF,Grid,SKM,7,0.5549481080999908,1,False
+chaco,B_Quality_only,REF,Grid,ARiSeL,8,0.5383148123986812,2,False
+chaco,B_Quality_only,REF,Grid,ESLIC,8,0.4899274850535145,3,False
+chaco,B_Quality_only,REF,Grid,REDCAP,8,0.29464662722204105,6,False
+chaco,B_Quality_only,REF,Grid,SCSC,8,0.3510986017150318,5,False
+chaco,B_Quality_only,REF,Grid,SKATER,8,0.48287464571315575,4,False
+chaco,B_Quality_only,REF,Grid,SKM,8,0.5792397933626091,1,False
+chaco,B_Quality_only,REF,Grid,ARiSeL,9,0.5266152616204128,2,False
+chaco,B_Quality_only,REF,Grid,ESLIC,9,0.47701972165797335,4,False
+chaco,B_Quality_only,REF,Grid,REDCAP,9,0.3625943245988678,5,False
+chaco,B_Quality_only,REF,Grid,SCSC,9,0.3511792139330993,6,False
+chaco,B_Quality_only,REF,Grid,SKATER,9,0.49618622346637764,3,False
+chaco,B_Quality_only,REF,Grid,SKM,9,0.5617112798555757,1,False
+chaco,B_Quality_only,REF,Grid,ARiSeL,10,0.5076510636403402,2,False
+chaco,B_Quality_only,REF,Grid,ESLIC,10,0.4683544852973,4,False
+chaco,B_Quality_only,REF,Grid,REDCAP,10,0.36266979478491146,5,False
+chaco,B_Quality_only,REF,Grid,SCSC,10,0.3213336673349617,6,False
+chaco,B_Quality_only,REF,Grid,SKATER,10,0.4936148114433894,3,False
+chaco,B_Quality_only,REF,Grid,SKM,10,0.5658881238886756,1,False
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,6,0.22345162337589286,6,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,6,0.7379625577782388,2,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,6,0.6674658993322745,4,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,6,0.38506059594916797,5,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,6,0.738872997555131,1,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKM,6,0.6986205579715506,3,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,7,0.21598236916375466,6,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,7,0.7444713847093335,2,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,7,0.6849401672011132,4,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,7,0.3247236882305583,5,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,7,0.7421191977566909,3,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKM,7,0.7495541033117011,1,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,8,0.24638179676428215,6,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,8,0.7402789736842053,2,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,8,0.6891305030533853,4,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,8,0.2964455619136622,5,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,8,0.7358785460573717,3,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKM,8,0.7642001529294541,1,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,9,0.22888696312109794,6,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,9,0.7418898849433861,3,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,9,0.7266119025450227,4,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,9,0.31616405406185055,5,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,9,0.7431516413034274,2,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKM,9,0.75443343653147,1,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,10,0.2273986608390101,6,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,10,0.7371125184313674,3,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,10,0.7216778648206633,4,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,10,0.3052725803671192,5,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,10,0.7384234400090087,2,True
+chaco,C_Full_polygon_JCR,REF,Rounded polygon 12 dp,SKM,10,0.7531461113681733,1,True
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,6,0.47129760876471766,5,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,6,0.49502511406372135,3,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,6,0.2645337784469255,6,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,6,0.5180054158351822,1,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,6,0.5127396388566148,2,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKM,6,0.4819945841648178,4,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,7,0.47854740522829586,4,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,7,0.5043355173828018,3,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,7,0.28609188201912716,6,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,7,0.3964703967941076,5,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,7,0.5100082077243624,2,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKM,7,0.5549481080999908,1,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,8,0.5383148123986812,2,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,8,0.4899274850535145,3,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,8,0.29464662722204105,6,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,8,0.3510986017150318,5,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,8,0.48287464571315575,4,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKM,8,0.5792397933626091,1,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,9,0.5266152616204128,2,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,9,0.47701972165797335,4,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,9,0.3625943245988678,5,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,9,0.3511792139330993,6,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,9,0.49618622346637764,3,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKM,9,0.5617112798555757,1,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ARiSeL,10,0.5076510636403402,2,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,ESLIC,10,0.4683544852973,4,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,REDCAP,10,0.36266979478491146,5,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SCSC,10,0.3213336673349617,6,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKATER,10,0.4936148114433894,3,False
+chaco,D_Quality_polygon_JCR,REF,Rounded polygon 12 dp,SKM,10,0.5658881238886756,1,False
+chaco,E_Full_CODIGO,CODIGO,Grid,ARiSeL,6,0.23303609758257096,6,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ESLIC,6,0.7351888106551094,2,True
+chaco,E_Full_CODIGO,CODIGO,Grid,REDCAP,6,0.676873059329111,4,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SCSC,6,0.37742476199294317,5,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKATER,6,0.739565910511788,1,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKM,6,0.7076355364153551,3,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ARiSeL,7,0.22405486894636517,6,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ESLIC,7,0.7420555991064289,2,True
+chaco,E_Full_CODIGO,CODIGO,Grid,REDCAP,7,0.6931603458737783,4,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SCSC,7,0.303897838816289,5,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKATER,7,0.7411801268239221,3,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKM,7,0.7533215664251461,1,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ARiSeL,8,0.24430324980337337,6,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ESLIC,8,0.7383157419801742,2,True
+chaco,E_Full_CODIGO,CODIGO,Grid,REDCAP,8,0.6982755496595123,4,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SCSC,8,0.28641039234235083,5,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKATER,8,0.7350576636516037,3,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKM,8,0.7719322803506946,1,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ARiSeL,9,0.22162520752867157,6,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ESLIC,9,0.7404295346329028,3,True
+chaco,E_Full_CODIGO,CODIGO,Grid,REDCAP,9,0.7364467567471978,4,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SCSC,9,0.314493018911609,5,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKATER,9,0.7431407831855927,2,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKM,9,0.7545265224142516,1,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ARiSeL,10,0.22138472354512762,6,True
+chaco,E_Full_CODIGO,CODIGO,Grid,ESLIC,10,0.7355088367664109,3,True
+chaco,E_Full_CODIGO,CODIGO,Grid,REDCAP,10,0.7316141307213332,4,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SCSC,10,0.29562812504915686,5,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKATER,10,0.7384164813557722,2,True
+chaco,E_Full_CODIGO,CODIGO,Grid,SKM,10,0.7532038655654454,1,True
+chaco,F_Quality_CODIGO,CODIGO,Grid,ARiSeL,6,0.5027628376689103,3,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ESLIC,6,0.4750113812919704,5,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,REDCAP,6,0.2738799284339266,6,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SCSC,6,0.5072082778614984,2,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKATER,6,0.5092227470940571,1,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKM,6,0.4927917221385017,4,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ARiSeL,7,0.5036047034213382,2,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ESLIC,7,0.481380045272042,4,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,REDCAP,7,0.2939722433520884,6,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SCSC,7,0.3493301964519235,5,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKATER,7,0.49957375817785094,3,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKM,7,0.5596120532288086,1,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ARiSeL,8,0.5381101270084355,2,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ESLIC,8,0.46662860548751633,4,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,REDCAP,8,0.3037107124554217,6,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SCSC,8,0.3271618120495962,5,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKATER,8,0.4712707259079213,3,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKM,8,0.5896439813276283,1,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ARiSeL,9,0.5106486229430047,2,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ESLIC,9,0.4654919077353442,4,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,REDCAP,9,0.38853825940355435,5,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SCSC,9,0.3468762878873316,6,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKATER,9,0.49606309750862065,3,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKM,9,0.5618353736387731,1,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ARiSeL,10,0.4953116619153462,2,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,ESLIC,10,0.45711180843207133,4,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,REDCAP,10,0.38793230046190497,5,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SCSC,10,0.2937698253432296,6,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKATER,10,0.4935390677925579,3,False
+chaco,F_Quality_CODIGO,CODIGO,Grid,SKM,10,0.5659646337938058,1,False

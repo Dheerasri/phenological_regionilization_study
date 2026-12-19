@@ -1,0 +1,10 @@
+"Dataset","Reference_attribute","Reference_ID","Cohesion","Vegetation_description","Spatial_units"
+"chaco","REF",1,97.7489059407866,"Bosque de xerofitas con Schinopsis lorentzii",488
+"chaco","REF",2,97.7393793377072,"Bosque de xerofitas con Schinopsis balansae y Schinopsis lorentzii, y Pastizal",486
+"chaco","REF",3,91.9341116992508,"Bosque de xerofitas con Schinopsis balansae y Schinopsis lorentzii, y Pastizal",96
+"chaco","REF",4,97.3148502737659,"Mosaico de Bosque de xerofitas, de mesofitas, Sabana y Selva de albardon",408
+"chaco","REF",5,97.0392133735388,"Pastizal de Spartina spartinae",367
+"chaco","CODIGO",12,97.7489059407866,"Bosque de xerofitas con Schinopsis lorentzii",488
+"chaco","CODIGO",13,96.9538221471177,"Bosque de xerofitas con Schinopsis balansae y Schinopsis lorentzii, y Pastizal",582
+"chaco","CODIGO",15,97.3148502737659,"Mosaico de Bosque de xerofitas, de mesofitas, Sabana y Selva de albardon",408
+"chaco","CODIGO",16,97.0392133735388,"Pastizal de Spartina spartinae",367

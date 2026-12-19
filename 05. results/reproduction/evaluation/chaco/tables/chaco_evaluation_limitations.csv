@@ -1,0 +1,10 @@
+Dataset,Aspect,Limitation
+chaco,Original benchmark comparison,Original Chaco benchmark assignments and metric tables were not available in inspected inputs.
+chaco,Reference convention,Original authors' use of REF or CODIGO has not been verified.
+chaco,Reference evaluation scope,Both references evaluated at all five cluster counts as an extended analysis.
+chaco,Polygon adjacency,Exact shared vertices produce an empty graph. Rounded lookup keys at 12 decimal places produce the same edges as the primary grid.
+chaco,Runtime comparability,Timing boundaries and execution environments differ across methods.
+chaco,ESLIC runtime,Recorded runtime excludes historical boundary correction post-processing.
+chaco,SKM runtime,Local Windows GeoDa GUI timing includes interface-related overhead.
+chaco,Spearman inference,Six methods per comparison; correlations and unadjusted p-values are exploratory.
+chaco,Reference sensitivity,"REF and CODIGO are related classifications derived from the same source polygons, not independent expert datasets."

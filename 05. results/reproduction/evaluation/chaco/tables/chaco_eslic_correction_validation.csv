@@ -1,0 +1,6 @@
+Dataset,raster_cell,row,col,original_label,corrected_label,candidate_count,temporal_distance,Raster_cell_ID,Python_row,Python_col,Expected_final_label,Final_CSV_label,Final_raster_label,Final_vector_label,Label_offset,Index_conversion,Label_conversion,Convention_status,Validated
+chaco,499,9,11,-1,20,1,0.163689469416204,498,8,10,21,21,21,21,1,One-based R cell number minus 1,Historical corrected label plus 1,Index arithmetic verified; label offset inferred and validated against final outputs,True
+chaco,862,15,8,-1,12,1,0.208028195508486,861,14,7,13,13,13,13,1,One-based R cell number minus 1,Historical corrected label plus 1,Index arithmetic verified; label offset inferred and validated against final outputs,True
+chaco,1165,20,6,-1,7,3,0.0839088991846486,1164,19,5,8,8,8,8,1,One-based R cell number minus 1,Historical corrected label plus 1,Index arithmetic verified; label offset inferred and validated against final outputs,True
+chaco,1286,22,5,-1,5,1,0.261775933896222,1285,21,4,6,6,6,6,1,One-based R cell number minus 1,Historical corrected label plus 1,Index arithmetic verified; label offset inferred and validated against final outputs,True
+chaco,1347,23,5,-1,2,2,0.0493557030431228,1346,22,4,3,3,3,3,1,One-based R cell number minus 1,Historical corrected label plus 1,Index arithmetic verified; label offset inferred and validated against final outputs,True

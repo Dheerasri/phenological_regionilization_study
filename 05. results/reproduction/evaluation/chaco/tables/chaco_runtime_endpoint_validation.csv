@@ -1,0 +1,5 @@
+Dataset,Reference_attribute,Runtime_weight,Scenario,Maximum_score_difference,Identical_ranks
+chaco,REF,0.0,B_Quality_only,0.0,True
+chaco,REF,0.25,A_Full_with_runtime,0.0,True
+chaco,CODIGO,0.0,F_Quality_CODIGO,0.0,True
+chaco,CODIGO,0.25,E_Full_CODIGO,0.0,True

@@ -1,0 +1,3 @@
+"Dataset","File","Rows","Columns","Bands","Spatial_units","Unique_classes","Grid_match","Reference_verified","Status"
+"synthetic_14400","eslic_synthetic_14400_supercell_labels.tif",120,120,1,14400,394,TRUE,FALSE,"Single-band candidate; provenance unverified"
+"synthetic_14400","synthetic_data_14400_units-1.tif",120,120,72,14400,,TRUE,FALSE,"Multiband input; not a verified reference"

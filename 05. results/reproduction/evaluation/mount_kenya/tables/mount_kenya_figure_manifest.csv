@@ -1,0 +1,26 @@
+Dataset,File,Category,DPI,Width_pixels,Height_pixels,Size_bytes
+mount_kenya,mount_kenya_chi_comparison.png,Primary metric comparison,300,2370,1406,168650
+mount_kenya,mount_kenya_jcr_comparison.png,Primary metric comparison,300,2370,1406,218385
+mount_kenya,mount_kenya_pci_comparison.png,Primary metric comparison,300,2369,1503,247976
+mount_kenya,mount_kenya_ari_comparison.png,Primary metric comparison,300,2371,1406,233943
+mount_kenya,mount_kenya_v_measure_comparison.png,Primary metric comparison,300,2370,1406,218820
+mount_kenya,mount_kenya_execution_time_seconds_comparison.png,Primary metric comparison,300,2366,1503,140409
+mount_kenya,mount_kenya_all_metrics.png,Combined primary metrics,300,4471,2699,847912
+mount_kenya,mount_kenya_homogeneity_completeness.png,Reference agreement,300,3570,1513,204072
+mount_kenya,mount_kenya_reference_pci_comparison.png,Reference cohesion,300,3869,1485,330284
+mount_kenya,mount_kenya_topsis_scenarios.png,TOPSIS comparison,300,4770,2660,268258
+mount_kenya,mount_kenya_topsis_rank_stability.png,TOPSIS ranking,300,4470,2675,522926
+mount_kenya,mount_kenya_runtime_sensitivity.png,Runtime sensitivity,300,4470,2672,662430
+mount_kenya,mount_kenya_runtime_rank_sensitivity.png,Runtime sensitivity,300,4470,2672,335320
+mount_kenya,mount_kenya_spearman_correlation.png,Rank correlation,300,2925,1316,174489
+mount_kenya,mount_kenya_jcr_adjacency_sensitivity.png,Adjacency sensitivity,300,3870,1513,461592
+mount_kenya,mount_kenya_topsis_adjacency_sensitivity.png,Adjacency sensitivity,300,3571,1513,373188
+mount_kenya,mount_kenya_adjacency_graph_comparison.png,Spatial graph validation,300,3270,1485,162005
+mount_kenya,mount_kenya_expert_reference_map.png,Expert reference map,300,3095,2088,171682
+mount_kenya,mount_kenya_reproduced_maps_k6.png,Regionalisation map panel,300,3870,2672,166570
+mount_kenya,mount_kenya_reproduced_maps_k7.png,Regionalisation map panel,300,3870,2672,163623
+mount_kenya,mount_kenya_reproduced_maps_k8.png,Regionalisation map panel,300,3870,2672,161627
+mount_kenya,mount_kenya_reproduced_maps_k9.png,Regionalisation map panel,300,3870,2672,164227
+mount_kenya,mount_kenya_reproduced_maps_k10.png,Regionalisation map panel,300,3870,2672,163631
+mount_kenya,mount_kenya_reference_agreement.png,Reference agreement,300,3853,1485,291396
+mount_kenya,mount_kenya_metric_availability.png,Metric availability,300,2669,1466,92622

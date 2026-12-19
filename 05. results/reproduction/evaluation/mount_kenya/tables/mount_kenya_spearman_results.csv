@@ -1,0 +1,21 @@
+Dataset,Clusters,Comparison,Scenario_A,Scenario_B,Spearman_rho,P_value,Methods_compared,Interpretation
+mount_kenya,6,Runtime inclusion sensitivity,A_Full_with_runtime,B_Quality_only,0.14285714285714288,0.7871720116618075,6,Descriptive rank agreement; six alternatives
+mount_kenya,6,Adjacency sensitivity with runtime,A_Full_with_runtime,C_Full_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,6,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,6,Runtime sensitivity using polygon JCR,C_Full_polygon_JCR,D_Quality_polygon_JCR,0.14285714285714288,0.7871720116618075,6,Descriptive rank agreement; six alternatives
+mount_kenya,7,Runtime inclusion sensitivity,A_Full_with_runtime,B_Quality_only,0.14285714285714288,0.7871720116618075,6,Descriptive rank agreement; six alternatives
+mount_kenya,7,Adjacency sensitivity with runtime,A_Full_with_runtime,C_Full_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,7,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,7,Runtime sensitivity using polygon JCR,C_Full_polygon_JCR,D_Quality_polygon_JCR,0.14285714285714288,0.7871720116618075,6,Descriptive rank agreement; six alternatives
+mount_kenya,8,Runtime inclusion sensitivity,A_Full_with_runtime,B_Quality_only,0.14285714285714288,0.7871720116618075,6,Descriptive rank agreement; six alternatives
+mount_kenya,8,Adjacency sensitivity with runtime,A_Full_with_runtime,C_Full_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,8,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,8,Runtime sensitivity using polygon JCR,C_Full_polygon_JCR,D_Quality_polygon_JCR,0.14285714285714288,0.7871720116618075,6,Descriptive rank agreement; six alternatives
+mount_kenya,9,Runtime inclusion sensitivity,A_Full_with_runtime,B_Quality_only,0.4285714285714286,0.3965014577259474,6,Descriptive rank agreement; six alternatives
+mount_kenya,9,Adjacency sensitivity with runtime,A_Full_with_runtime,C_Full_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,9,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,9,Runtime sensitivity using polygon JCR,C_Full_polygon_JCR,D_Quality_polygon_JCR,0.4285714285714286,0.3965014577259474,6,Descriptive rank agreement; six alternatives
+mount_kenya,10,Runtime inclusion sensitivity,A_Full_with_runtime,B_Quality_only,0.3714285714285715,0.46847813411078715,6,Descriptive rank agreement; six alternatives
+mount_kenya,10,Adjacency sensitivity with runtime,A_Full_with_runtime,C_Full_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,10,Adjacency sensitivity without runtime,B_Quality_only,D_Quality_polygon_JCR,1.0,0.0,6,Descriptive rank agreement; six alternatives
+mount_kenya,10,Runtime sensitivity using polygon JCR,C_Full_polygon_JCR,D_Quality_polygon_JCR,0.3714285714285715,0.46847813411078715,6,Descriptive rank agreement; six alternatives

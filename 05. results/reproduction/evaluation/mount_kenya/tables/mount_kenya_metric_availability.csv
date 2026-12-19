@@ -1,0 +1,7 @@
+Dataset,Criterion,Expected_configurations,Available_configurations,Missing_configurations,Evaluation_scope
+mount_kenya,CHI,30,30,0,All-k evaluation
+mount_kenya,JCR,30,30,0,All-k evaluation
+mount_kenya,PCI,30,30,0,All-k evaluation
+mount_kenya,ARI,30,30,0,All-k expert-reference evaluation
+mount_kenya,V_measure,30,30,0,All-k expert-reference evaluation
+mount_kenya,Execution_time_seconds,30,30,0,All-k evaluation

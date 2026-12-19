@@ -1,0 +1,6 @@
+Dataset,Benchmark,Available,Source,Status
+mount_kenya,Original expert reference,True,mtkenya_data.shp,Validated 896-unit classification
+mount_kenya,Original regionalisation assignments,False,,Not identified in available inputs
+mount_kenya,Original quality metric values,False,,Not identified in available inputs
+mount_kenya,Original Mount Kenya runtime,False,running time.csv,Supplied table covers synthetic datasets
+mount_kenya,Original Mount Kenya TOPSIS ranking,False,,Not reconstructed

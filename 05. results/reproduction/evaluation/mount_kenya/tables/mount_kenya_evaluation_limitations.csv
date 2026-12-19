@@ -1,0 +1,10 @@
+Dataset,Component,Limitation
+mount_kenya,Temporal features,Two masked original raster values retained as zero from original vector and CSV attributes
+mount_kenya,Reference evaluation,Same six-class expert reference used for k=6 to k=10; original all-k protocol not independently verified
+mount_kenya,JCR,Primary grid and distance graphs agree; exact shared-vertex polygon graph misses 188 directed connections
+mount_kenya,ESLIC,Recorded segmentation time excludes reconstructed polygon assembly
+mount_kenya,SCSC,Adjusted spatial threshold and dimension-preserving function corrections
+mount_kenya,SKM,Local Windows GeoDa GUI-based timing
+mount_kenya,TOPSIS,Runtime-inclusive ranking combines different execution environments and timing boundaries
+mount_kenya,Spearman,Six methods per comparison; correlations and unadjusted p-values are descriptive
+mount_kenya,Original benchmark comparison,Agreement with expert reference is not agreement with original regionalisation assignments

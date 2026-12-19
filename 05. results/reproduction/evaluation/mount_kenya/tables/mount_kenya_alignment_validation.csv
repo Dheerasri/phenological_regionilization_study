@@ -1,0 +1,7 @@
+Dataset,Method,Source,Aligned_units,Max_feature_difference,Alignment_method,Reference_attributes_match,Validated
+mount_kenya,ARiSeL,arisel_mount_kenya_points.gpkg,896,0.0,Raster cell ID,True,True
+mount_kenya,REDCAP,redcap_mount_kenya_points.gpkg,896,0.0,Raster cell ID,True,True
+mount_kenya,SKATER,skater_mount_kenya_points.gpkg,896,0.0,Raster cell ID,True,True
+mount_kenya,ESLIC,eslic_mount_kenya_polygons.gpkg,896,0.0,Raster cell ID,True,True
+mount_kenya,SKM,skm_mount_kenya_points.gpkg,896,0.0,Raster cell ID,True,True
+mount_kenya,SCSC,scsc_mount_kenya_points.gpkg,896,0.0,Raster cell ID,True,True

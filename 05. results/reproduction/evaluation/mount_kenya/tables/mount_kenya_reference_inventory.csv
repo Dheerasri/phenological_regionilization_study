@@ -1,0 +1,7 @@
+Dataset,Reference_ID,code,layer,Spatial_units,Source,Reference_verified
+mount_kenya,1,AZ,afro alpine,57,mtkenya_data.shp,True
+mount_kenya,2,HZ,heath,79,mtkenya_data.shp,True
+mount_kenya,3,UMF,upper montane forest,96,mtkenya_data.shp,True
+mount_kenya,4,LMWF,wet montane forest,182,mtkenya_data.shp,True
+mount_kenya,5,LMDF,dry montane forest,166,mtkenya_data.shp,True
+mount_kenya,6,BZ,bamboo,316,mtkenya_data.shp,True

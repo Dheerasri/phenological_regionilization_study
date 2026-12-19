@@ -1,0 +1,4 @@
+Dataset,Graph,Directed_connections,Connected_components,Islands,Missing_grid_edges,Additional_edges
+mount_kenya,Eight-neighbour grid,6812,1,0,0,0
+mount_kenya,Distance band 1320 m,6812,1,0,0,0
+mount_kenya,Exact shared polygon vertices,6624,2,0,188,0

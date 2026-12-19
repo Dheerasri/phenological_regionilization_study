@@ -1,0 +1,3 @@
+Dataset,POLY_ID,Raster_row,Raster_col,Feature,Original_raster_missing,Original_vector_value,Original_CSV_value,Restored_raster_value,Evaluation_value,Treatment
+mount_kenya,376,0,11,NDVI_10,True,0.0,0.0,0.0,0.0,Retain original vector attribute
+mount_kenya,376,0,11,EVI_10,True,0.0,0.0,0.0,0.0,Retain original vector attribute

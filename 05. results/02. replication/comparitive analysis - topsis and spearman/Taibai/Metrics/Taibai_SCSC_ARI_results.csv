@@ -1,0 +1,7 @@
+Clustering_Column,Reference_Column,Coverage,Pixels,ARI
+SCSC6_,belt_id,Full pixels,47373,0.0393109011362949
+SCSC8_,belt_id,Full pixels,47373,0.048749700882576644
+SCSC10_,belt_id,Full pixels,47373,0.04429151225989999
+SCSC6_,belt_id,Common pixels,47038,0.03988304743228993
+SCSC8_,belt_id,Common pixels,47038,0.049324494376511936
+SCSC10_,belt_id,Common pixels,47038,0.044587976551913766

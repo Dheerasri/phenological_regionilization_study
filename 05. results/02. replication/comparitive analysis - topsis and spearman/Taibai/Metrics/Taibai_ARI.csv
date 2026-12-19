@@ -1,0 +1,16 @@
+Clustering_Column,Reference_Column,Coverage,Pixels,ARI
+Skater6_,belt_id,Full pixels,47372,0.13642201007539545
+Skater8_,belt_id,Full pixels,47372,0.0839869867794504
+Skater10_,belt_id,Full pixels,47372,0.09876943990624984
+Redcap6_,belt_id,Full pixels,47372,0.1609154836769406
+Redcap8_,belt_id,Full pixels,47372,0.15983232399998187
+Redcap10_,belt_id,Full pixels,47372,0.1578980789740065
+Skater6_,belt_id,Common pixels,47037,0.13972301626877343
+Skater8_,belt_id,Common pixels,47037,0.08597583286638807
+Skater10_,belt_id,Common pixels,47037,0.10073733912007006
+ESLIC6_,belt_id,Common pixels,47037,0.15864760378347423
+ESLIC8_,belt_id,Common pixels,47037,0.14524778354589057
+ESLIC10_,belt_id,Common pixels,47037,0.13155988996006826
+Redcap6_,belt_id,Common pixels,47037,0.1623679576623621
+Redcap8_,belt_id,Common pixels,47037,0.16132749741866492
+Redcap10_,belt_id,Common pixels,47037,0.1594679799841049

@@ -1,0 +1,81 @@
+Data Management Plan
+Project: Benchmarking Phenological Regionalisation Methods: A Reproducibility and Replication Study
+Authors: Jason Adei & Dheerasri Belagodu Venkatesh  
+Institution: University of Twente – ITC Faculty  
+Last updated: 17 December 2026  
+Scope: Taibai work documented in the project chats. Confirm institutional requirements and the other author's contributions before submission.
+1. Research Data Description
+The Taibai workflow uses MODIS NDVI and EVI observations, a study boundary and a digitised vegetation-belt reference. Monthly means for 2015–2024 were averaged by calendar month to produce 24 features per pixel. The prepared grid contains 47,373 pixels, of which 47,372 have a reference belt label. Outputs include regionalisation labels, categorical rasters, evaluation tables and an interim TOPSIS ranking. Vegetation belts are comparison references, not verified phenological regions.
+2. Data Sources and Acquisition
+MODIS data were obtained for Taibai and processed in the Taibai processing notebook. MODIS data were downloaded through NASA AppEEARS (Earthdata). The Taibai_China area request was completed on 8 December 2026. Confirm the exact MODIS product identifiers and versions from the request details before publication. The vegetation reference was digitised and rasterised in QGIS from Yao, Y., Suonan, D., & Zhang, J. (2020). Compilation of 1:50,000 vegetation type map with remote sensing images based on mountain altitudinal belts of Taibai Mountain in the North-South transitional zone of China. Journal of Geographical Sciences, 30, 267–280. https://doi.org/10.1007/s11442-020-1727-6. The study boundary is stored in a GeoPackage. The comparison workflow follows the published benchmark and its replication package, DOI 10.17026/PT/Y1ZQAZ. Confirm the original map citation and redistribution terms before sharing derived labels.
+3. Data Organisation and File Formats
+The Taibai Replication Package contains Data/Taibai for prepared inputs, regionalization_methods for method notebooks and outputs, regionalization_results_raster for categorical GeoTIFFs, Metrics for evaluation notebooks and CSVs, TOPSIS for rankings, Maps for map exports, and Environment for software records. GeoPackages store polygons and attributes, GeoTIFFs store raster grids, CSVs store tabular values, and IPython notebooks record code and outputs. Shapefile components must be kept together. Preserve original inputs and distinguish modified SCSC outputs from original benchmark outputs.
+4. Data Storage and Backup
+Work is stored in the University of Twente notebook environment under /data/private/Taibai, China/Taibai Replication Package. A local project workspace holds the DOI package and report drafts. GitHub repositories are the planned version-control and backup location for code, notebooks, documentation and permitted small outputs. A remote push and recovery have not been verified. Keep large rasters and restricted inputs in approved university storage; record their locations and checksums in the repository. Confirm backup frequency and retention with the storage owner.
+5. Data Processing and Quality Control
+Checked raster grids, CRS, NoData masks, feature counts and pixel IDs. Applied the MODIS 0.0001 scale factor and calculated monthly climatologies. Quality bits were inspected without applying a quality filter. Rasterised method labels on the Taibai grid and checked coverage. ESLIC covers 47,038 pixels; common reference comparisons use 47,037 labeled pixels. CHI and JCR use common coverage in the interim ranking, while PCI and V-measure use available raster overlap. Preserve these differences in reporting. The original full-scale SCSC failed at the dense eigensolver. A separate sparse adaptation matched the original on a 500-pixel test and produced full-grid labels, with k-means warnings. Full-scale equivalence is unverified.
+The available preregistration draft names Mount Kenya, Kilimanjaro, Chaco and Cerrado. Taibai is outside those named site pairs. Document this difference and confirm the applicable registration before treating Taibai as a confirmatory test of H1 or H2. The modified sparse SCSC and interim TOPSIS are exploratory. ARISEL has no confirmed saved complete result and is excluded from the final comparison. SKM timing observations from the interface include observation overhead; keep the sensitivity ranking separate from the benchmark-weight ranking.
+6. Metadata and Documentation
+The processing notebook records the MODIS scale factor (0.0001), 2015–2024 monthly climatology, pixel IDs, coordinates and 24 NDVI/EVI features. The WGS 84 grid is EPSG:4326, 181 rows × 441 columns. The digitised reference comes from Yao, Suonan and Zhang (2020), DOI 10.1007/s11442-020-1727-6. The map legend, boundary and processing records provide provenance for the derived files.
+Regionalisation notebooks record methods, cluster counts and parameters. Metrics and TOPSIS notebooks record coverage, reference overlap, weights and ranking decisions. The prepared dataset contains 47,373 pixels, with 47,372 reference labels, 47,038 ESLIC labels and 47,037 common labeled pixels. The records distinguish missing labels, runtime measurements, the incomplete ARISEL run and the experimental sparse SCSC adaptation. Environment files and the daily report provide additional provenance.
+7. Data Security and Access
+The working package is stored in the University of Twente’s access-controlled Jupyter environment. The intended access group is the researchers and authorised supervisors. Local copies are held on the researcher’s laptop. Credentials and access tokens are excluded from research files.
+The plan is to keep working code and documentation in a private GitHub repository while sharing rights are checked. Repository visibility has not been verified. No human participant data were used in the analysis.
+8. Data Licensing and Intellectual Property
+The benchmark replication dataset is listed under CC BY 4.0 in the DANS catalogue (DOI 10.17026/PT/Y1ZQAZ). The Taibai workflow adapts the benchmark methods and cites the original package. Individual file exceptions have not been verified.
+MODIS data were obtained through NASA AppEEARS. NASA requests acknowledgement and dataset citation. The precise product, collection and DOI are not recorded here. NASA’s data-use guidance is at https://ladsweb.modaps.eosdis.nasa.gov/learn/.
+The vegetation reference was digitised from Yao, Suonan and Zhang (2020), DOI 10.1007/s11442-020-1727-6. Permission to publicly redistribute the map or digitisation remains unverified, as do the study-boundary redistribution terms.
+9. Data Sharing and Preservation
+The working package is kept in the university workspace. GitHub is intended for versioned notebooks, scripts, documentation, permitted small tables and environment records. GitHub Desktop showed the repository phenological_regionilization_study on main; three boundary-file deletions were pending. These were left uncommitted. A complete remote backup has not been verified.
+Large rasters and restricted inputs are intended to remain in university storage, with their locations and access conditions documented in the README. A persistent repository deposit and restoration test have not yet been completed. The planned final package includes methods, metrics, maps, limitations and environment records.
+10. Responsibilities and Updates
+We divided the work between replication and reproduction. I am responsible for replication, and Dheerasri Belagodu Venkatesh is responsible for reproduction. We each verify our own analyses and keep our files and documentation up to date. We will coordinate the final backup and sharing of the project.
+Software Environment
+1. Computing Environment
+Operating system: Linux-based remote notebook environment. Exact distribution not recorded.
+Computer specifications: Remote session reported 755 GiB total memory, 699 GiB available and a cgroup limit of 790273982464 bytes at the time checked. CPU model and allocation unverified. These figures describe the environment, not the laptop.
+Primary working environment: University of Twente JupyterLab, accessed from the user's laptop. QGIS was used for digitisation and rasterisation.
+2. Programming Environment
+Programming languages: Python and R.
+Python version and distribution: Python 3.8.10 in the checked remote terminal. Distribution not verified.
+Notebook environment: JupyterLab 3.4.8 in the checked remote environment.
+3. Software and Libraries
+Versions below are from the saved environment files, not a fresh verification of every kernel.
+Software / Library	Version	Purpose
+Python	3.8.10	Programming
+JupyterLab	3.4.8	Notebook analysis
+QGIS	3.44.8 (installed on macOS, checked 17 December 2026)	Digitisation and rasterisation
+Google Earth Engine	Not verified as used	Remote sensing service if used
+NumPy	1.23.5	Numerical computing
+pandas	1.4.4	Tables
+GeoPandas	0.11.1	Vector data
+rasterio	1.3.2	Raster data
+scikit-learn	1.1.1	Metrics
+libpysal	4.6.2	Spatial weights
+PyGeoDa	0.0.8.post1	Regionalisation
+R	4.2.1 (University of Twente notebook server, checked 17 December 2026)	Spatial analysis
+landscapemetrics	2.2.1	PCI
+raster	3.5.29	Raster metrics
+sabre	0.4.3	V-measure
+sf	1.0.8	Vector processing
+terra	1.6.17	Raster processing
+speCluster	0.0.1	SCSC
+supercells	2.0.1	ESLIC supercells
+ggplot2	3.3.6	Visualisation
+scikit-criteria	0.8.6	TOPSIS
+4. Environment Management
+Python and R packages were installed in notebook environments. R installations used /home/jovyan/R/library when the system library was not writable. Some packages required rebuilding after missing shared-library errors. Package installation issues are reflected in the notebook and environment records.
+5. Reproducibility
+Environment/Python_packages.txt, Environment/R_packages.txt and the notebooks are retained with the project. The saved package lists may not include all dependencies used later, including TOPSIS and sparse SCSC. The manual SKM run used GeoDa 1.22.0 on macOS, with KMeans++, 150 reruns, 1,000 maximum iterations, Range Adjust, centroid weight 0.5 and seed 42. Version records may differ between kernels. The notebooks distinguish original and modified methods and document recorded seeds and runtime boundaries.
+6. Updates
+Date	Change	Reason
+16 December 2026	Documented environment and sparse SCSC experiment	Reproducibility and failed dense calculation
+17 December 2026	Added TOPSIS runtime-weight sensitivity	Check dependence on runtime weighting
+17 December 2026	Added SKM and sparse SCSC metric notebooks and extended TOPSIS tables	Compare available methods and disclose missing timing
+17 December 2026	Updated interpretation and submission review	Document ARISEL limitations and separate runtime sensitivity
+| 17 December 2026 | Added confirmed source and role details | Record AppEEARS, map citation, QGIS version and planned GitHub storage |
+AI Use Log
+Project: Benchmarking Phenological Regionalisation Methods: A Reproducibility and Replication Study  
+Authors: Jason Adei & Dheerasri Belagodu Venkatesh
+Purpose
+This log records AI assistance visible in the project conversation. The researcher remains responsible for checking code, decisions and results. Model identifiers were not recorded for earlier sessions.

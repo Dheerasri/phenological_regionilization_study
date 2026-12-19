@@ -1,0 +1,7 @@
+Clustering_Column,Reference_Column,Coverage,Pixels,ARI
+SKM6,belt_id,Full pixels,47373,0.09527719483703342
+SKM8,belt_id,Full pixels,47373,0.13298503689107813
+SKM10,belt_id,Full pixels,47373,0.1218961065618084
+SKM6,belt_id,Common pixels,47038,0.09683755972818994
+SKM8,belt_id,Common pixels,47038,0.13399361787951852
+SKM10,belt_id,Common pixels,47038,0.12268701136674438

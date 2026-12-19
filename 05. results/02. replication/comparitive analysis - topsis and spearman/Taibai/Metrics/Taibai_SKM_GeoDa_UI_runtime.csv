@@ -1,0 +1,6 @@
+Method,Regions,UI_Wall_Seconds,Timing_Basis,Settings
+SKM6,6,25.347,GeoDa UI wall time; includes display and observation overhead,24 NDVI/EVI features; centroid weight 0.5; range adjust; KMeans++; 150 reruns; 1000 iterations; seed 42
+SKM7,7,28.604,GeoDa UI wall time; includes display and observation overhead,24 NDVI/EVI features; centroid weight 0.5; range adjust; KMeans++; 150 reruns; 1000 iterations; seed 42
+SKM8,8,31.795,GeoDa UI wall time; includes display and observation overhead,24 NDVI/EVI features; centroid weight 0.5; range adjust; KMeans++; 150 reruns; 1000 iterations; seed 42
+SKM9,9,46.858,GeoDa UI wall time; includes display and observation overhead,24 NDVI/EVI features; centroid weight 0.5; range adjust; KMeans++; 150 reruns; 1000 iterations; seed 42
+SKM10,10,46.535,GeoDa UI wall time; includes display and observation overhead,24 NDVI/EVI features; centroid weight 0.5; range adjust; KMeans++; 150 reruns; 1000 iterations; seed 42
